@@ -1,0 +1,2883 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subang Gadget — Jual Beli HP Baru & Bekas Kabupaten Subang</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='26' fill='%23ffffff'/%3E%3Cpath d='M60 14 L22 28 V60 C22 86 60 106 60 106 V14 Z' fill='%231E3A8A'/%3E%3Cpath d='M60 14 L98 28 V60 C98 86 60 106 60 106 V14 Z' fill='%2310B981'/%3E%3Crect x='40' y='20' width='40' height='68' rx='8' fill='%23ffffff' stroke='%230F294A' stroke-width='4.5'/%3E%3Cpath d='M25 56 L47 64 L60 56 L73 64 L95 56' stroke='%230F294A' stroke-width='7' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                        },
+                        wa: {
+                            500: '#25D366',
+                            600: '#16a34a',
+                            700: '#15803d',
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-600 selection:text-white">
+
+    <!-- ========================================== -->
+    <!-- NAVBAR UTAMA                               -->
+    <!-- ========================================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-2 sm:gap-3">
+                <!-- Logo & Brand -->
+                <a href="#beranda" class="flex items-center gap-2.5 sm:gap-3 shrink-0 group">
+                    <div id="navbarLogoBox" class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-white border border-slate-200 p-1 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform overflow-hidden"></div>
+                    <div>
+                        <span class="block text-base sm:text-xl font-extrabold tracking-tight text-[#0F294A] leading-none">
+                            Subang <span class="text-brand-600">Gadget</span>
+                        </span>
+                        <span class="block text-[9px] sm:text-[10px] font-extrabold tracking-wider uppercase text-emerald-700 mt-1">
+                            PASAR HP TERPERCAYA SUBANG
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Navigasi Tengah & Aksi Kanan -->
+                <div class="flex items-center gap-1.5 sm:gap-2.5">
+                    <a href="#katalog" class="hidden md:inline-flex text-sm font-semibold text-slate-600 hover:text-brand-600 px-3 py-2 rounded-xl transition-colors">
+                        Katalog HP
+                    </a>
+                    <a href="#sop-komisi" class="hidden lg:inline-flex text-sm font-semibold text-slate-600 hover:text-brand-600 px-3 py-2 rounded-xl transition-colors">
+                        SOP & Komisi
+                    </a>
+                    <a href="#transaksi-sukses" class="inline-flex items-center gap-1 text-xs sm:text-sm font-bold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 px-2.5 sm:px-3 py-2 rounded-xl transition-colors">
+                        <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M20 6 9 17l-5-5"/>
+                        </svg>
+                        <span class="hidden sm:inline">Bukti Sukses</span>
+                        <span class="sm:hidden">Bukti</span>
+                    </a>
+                    <a href="#rekber-qris" class="hidden xl:inline-flex text-sm font-semibold text-slate-600 hover:text-brand-600 px-3 py-2 rounded-xl transition-colors">
+                        Rekber QRIS
+                    </a>
+                    <button type="button" onclick="openSellModal()" class="inline-flex items-center gap-1.5 bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-bold px-3 sm:px-4 py-2.5 rounded-xl shadow-sm transition-all">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/>
+                        </svg>
+                        <span>Jual HP</span>
+                    </button>
+                    <button type="button" id="adminToggleBtn" onclick="handleAdminNavClick()" class="inline-flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 text-xs sm:text-sm font-bold px-2.5 sm:px-3.5 py-2.5 rounded-xl transition-all">
+                        <svg class="w-4 h-4 text-brand-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                        <span id="adminBtnLabel" class="hidden sm:inline">Mode Admin</span>
+                        <span id="adminBtnLabelMobile" class="sm:hidden">Admin</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- HERO SECTION                               -->
+    <!-- ========================================== -->
+    <section id="beranda" class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-brand-900 to-slate-900 text-white py-12 sm:py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 backdrop-blur-sm px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-emerald-300">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Transaksi Satu Pintu Resmi via Admin Subang (0821-1940-0100)
+                    </div>
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+                        Jual Beli HP Baru & Bekas Terpercaya Se-<span class="text-emerald-400">Kabupaten Subang</span>
+                    </h1>
+                    <p class="text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
+                        Dilengkapi sistem <strong>Kunci Unit / Tanda Jadi Rp5.000</strong> (memotong harga saat deal), <strong>Komisi Transparan Maksimal Rp50.000</strong>, rating bintang penjual, serta <strong>Rekber QRIS Jasa Suruh Indonesia</strong>.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3 pt-2">
+                        <a href="#katalog" class="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-6 py-3.5 rounded-2xl shadow-lg transition-all text-sm sm:text-base">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+                            </svg>
+                            Lihat Katalog HP
+                        </a>
+                        <a href="#sop-komisi" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold px-5 py-3.5 rounded-2xl transition-all text-sm sm:text-base">
+                            SOP & Skema Komisi
+                        </a>
+                        <button type="button" onclick="contactGeneralAdmin()" class="inline-flex items-center justify-center gap-2 bg-wa-600 hover:bg-wa-500 text-white font-bold px-5 py-3.5 rounded-2xl shadow-md transition-all text-sm sm:text-base">
+                            Chat WA Admin
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Kartu Ringkasan Skema Transaksi -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 space-y-4 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-white/10 pb-3.5 gap-3">
+                            <div class="flex items-center gap-3">
+                                <div id="heroLogoBox" class="w-12 h-12 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-md shrink-0 overflow-hidden"></div>
+                                <div>
+                                    <span class="block text-sm font-extrabold text-white leading-tight">Subang Gadget</span>
+                                    <span class="block text-[10px] font-bold uppercase tracking-wider text-emerald-300">Pasar HP Terpercaya Subang</span>
+                                </div>
+                            </div>
+                            <span class="text-[11px] font-mono bg-white/15 px-2.5 py-1 rounded-lg shrink-0">0821-1940-0100</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-100">
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-xl bg-amber-400/20 text-amber-300 flex items-center justify-center shrink-0 mt-0.5 font-bold">🔒</span>
+                                <span><strong>Kunci Unit Rp5.000:</strong> Tanda jadi sebelum COD/transaksi. <em>Memotong harga HP jika deal</em>, hangus jika pembeli batal sepihak, refund 100% jika penjual bermasalah.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center shrink-0 mt-0.5 font-bold">Rp</span>
+                                <span><strong>Komisi Admin Ringan:</strong> Rp15rb (&lt;1jt), Rp20rb (1jt–3jt), &amp; maksimal <strong>Rp50.000</strong> (&gt;3jt).</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-xl bg-sky-500/20 text-sky-300 flex items-center justify-center shrink-0 mt-0.5 font-bold">★</span>
+                                <span><strong>Rating Bintang &amp; Rekber QRIS:</strong> Galeri bukti transaksi nyata &amp; pembayaran aman via QRIS <em>Jasa Suruh Indonesia</em>.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- PANEL KHUSUS ADMIN (TERSEMBUNYI DEFAULT)   -->
+    <!-- ========================================== -->
+    <section id="adminDashboardSection" class="hidden bg-slate-900 text-white border-b-4 border-amber-400 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-700 pb-4">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider bg-amber-400 text-slate-950 px-3 py-1 rounded-full">
+                        Dashboard Administrator Terverifikasi
+                    </span>
+                    <h2 class="text-2xl font-extrabold mt-2">Pelacakan Pemilik, Template WA & Bukti Transaksi</h2>
+                    <p class="text-xs sm:text-sm text-slate-400">Kelola stok HP, lacak pemilik asli, gunakan template balasan WA Tanda Jadi Rp5.000, dan pantau komisi (WA: 0821-1940-0100).</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <button type="button" onclick="openSellModal()" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-all">
+                        + Tambah Unit HP
+                    </button>
+                    <button type="button" onclick="openUploadTxModal()" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-all">
+                        + Upload Bukti Transaksi
+                    </button>
+                    <button type="button" onclick="logoutAdmin()" class="bg-rose-600 hover:bg-rose-500 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-all">
+                        Keluar Mode Admin
+                    </button>
+                </div>
+            </div>
+
+            <!-- Statistik Admin -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4" id="adminStatsGrid"></div>
+
+            <!-- Navigasi Tab Mode Admin -->
+            <div class="flex flex-wrap items-center gap-2 border-b border-slate-700 pb-3">
+                <button type="button" id="adminTabUnitsBtn" onclick="switchAdminTab('UNITS')"
+                    class="px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-amber-400 text-slate-950 transition-all">
+                    1. Pelacakan Pemilik & Status Unit
+                </button>
+                <button type="button" id="adminTabTemplatesBtn" onclick="switchAdminTab('TEMPLATES')"
+                    class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition-all">
+                    2. Template WA Admin (Tanda Jadi Rp5rb & Hold)
+                </button>
+                <button type="button" id="adminTabTxBtn" onclick="switchAdminTab('TX')"
+                    class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition-all">
+                    3. Moderasi Bukti Transaksi & Rating
+                </button>
+                <button type="button" id="adminTabBrandBtn" onclick="switchAdminTab('BRAND')"
+                    class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition-all">
+                    4. Pengaturan Logo Brand
+                </button>
+            </div>
+
+            <!-- TAB 1: PELACAKAN PEMILIK BARANG -->
+            <div id="adminPanelUnits" class="bg-slate-800/90 border border-slate-700 rounded-2xl p-5 space-y-4">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+                    <div>
+                        <h3 class="text-base font-bold text-amber-300">Lacak Cepat Pemilik Barang & Komisi Admin</h3>
+                        <p class="text-xs text-slate-400">Ketik Kode Unit (contoh: <span class="font-mono text-white">SBG-101</span>), tipe HP, atau nama pemilik.</p>
+                    </div>
+                    <div class="w-full md:w-80">
+                        <input type="text" id="adminSearchInput" placeholder="Cari Kode Unit / HP / Nama Pemilik..."
+                            class="w-full bg-slate-900 border border-slate-600 focus:border-amber-400 rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-400 outline-none">
+                    </div>
+                </div>
+
+                <div class="overflow-x-auto rounded-xl border border-slate-700">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-slate-950/80 text-slate-300 border-b border-slate-700">
+                                <th class="py-3 px-3 font-bold">Kode & Unit HP</th>
+                                <th class="py-3 px-3 font-bold">Harga & Komisi Flat</th>
+                                <th class="py-3 px-3 font-bold">Pemilik & Rating</th>
+                                <th class="py-3 px-3 font-bold">Lokasi & Alamat COD</th>
+                                <th class="py-3 px-3 font-bold">Status Unit</th>
+                                <th class="py-3 px-3 font-bold text-right">Aksi Admin</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminTableBody" class="divide-y divide-slate-700/80 bg-slate-800/40"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB 2: TEMPLATE BALASAN WHATSAPP ADMIN -->
+            <div id="adminPanelTemplates" class="hidden bg-slate-800/90 border border-slate-700 rounded-2xl p-5 space-y-5">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-700 pb-4">
+                    <div>
+                        <h3 class="text-base font-bold text-emerald-300">Generator Template Balasan WhatsApp Admin</h3>
+                        <p class="text-xs text-slate-400">Pilih Kode Unit di bawah untuk mengisi otomatis teks balasan Tahap 1 (Cek Stok Gratis), Tahap 2 (Minta Tanda Jadi QRIS Rp5.000), dan Konfirmasi Hold ke Penjual.</p>
+                    </div>
+                    <div class="w-full md:w-80">
+                        <select id="adminTemplateUnitSelect" onchange="renderAdminTemplates()"
+                            class="w-full bg-slate-900 border border-slate-600 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-white outline-none">
+                        </select>
+                    </div>
+                </div>
+
+                <div id="adminTemplatesGrid" class="grid grid-cols-1 lg:grid-cols-3 gap-4"></div>
+            </div>
+
+            <!-- TAB 3: MODERASI BUKTI TRANSAKSI SUKSES -->
+            <div id="adminPanelTx" class="hidden bg-slate-800/90 border border-slate-700 rounded-2xl p-5 space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div>
+                        <h3 class="text-base font-bold text-emerald-300">Daftar Bukti Transaksi Sukses & Ulasan Pembeli</h3>
+                        <p class="text-xs text-slate-400">Setiap bukti transaksi otomatis memperbarui skor bintang dan jumlah transaksi penjual.</p>
+                    </div>
+                    <button type="button" onclick="openUploadTxModal()" class="self-start sm:self-auto bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs px-3.5 py-2 rounded-xl">
+                        + Tambah Bukti Baru
+                    </button>
+                </div>
+                <div class="overflow-x-auto rounded-xl border border-slate-700">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-slate-950/80 text-slate-300 border-b border-slate-700">
+                                <th class="py-3 px-3 font-bold">Unit Terjual & Tanggal</th>
+                                <th class="py-3 px-3 font-bold">Penjual & Rating</th>
+                                <th class="py-3 px-3 font-bold">Nominal & Metode</th>
+                                <th class="py-3 px-3 font-bold">Ulasan Pembeli</th>
+                                <th class="py-3 px-3 font-bold text-right">Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminTxTableBody" class="divide-y divide-slate-700/80 bg-slate-800/40"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB 4: PENGATURAN LOGO BRAND KUSTOM -->
+            <div id="adminPanelBrand" class="hidden bg-slate-800/90 border border-slate-700 rounded-2xl p-5 space-y-5">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-700 pb-4">
+                    <div>
+                        <h3 class="text-base font-bold text-amber-300">Logo Resmi Subang Gadget</h3>
+                        <p class="text-xs text-slate-400">Secara default menggunakan logo vektor SVG presisi tinggi (Perisai Biru-Hijau + Smartphone + Jabat Tangan). Admin juga dapat mengunggah file gambar logo langsung (misalnya <span class="font-mono text-slate-200">ea5b7342.jpeg</span>).</p>
+                    </div>
+                    <button type="button" onclick="resetCustomBrandLogo()" class="self-start md:self-auto bg-slate-700 hover:bg-slate-600 text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all">
+                        Pulihkan Logo Vektor Bawaan
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-4 flex flex-col items-center justify-center bg-white rounded-2xl p-6 text-center space-y-2 border border-slate-300">
+                        <div id="adminLogoPreviewBox" class="w-28 h-28 flex items-center justify-center overflow-hidden"></div>
+                        <div class="text-lg font-extrabold text-[#0F294A] tracking-tight">Subang Gadget</div>
+                        <div class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-700">PASAR HP TERPERCAYA SUBANG</div>
+                    </div>
+                    <div class="md:col-span-8 space-y-3">
+                        <label class="block text-xs font-extrabold uppercase tracking-wider text-slate-300">
+                            Unggah File Gambar Logo Kustom (JPG / PNG / WEBP)
+                        </label>
+                        <input type="file" id="brandLogoUploadInput" accept="image/*" onchange="handleBrandLogoUpload(event)"
+                            class="block w-full text-xs text-slate-300 file:mr-4 file:py-2.5 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-extrabold file:bg-amber-400 file:text-slate-950 hover:file:bg-amber-300 cursor-pointer bg-slate-900 border border-slate-700 rounded-xl p-2">
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Gambar yang diunggah otomatis dikompresi, disimpan di penyimpanan lokal browser (<code class="text-amber-300">localStorage</code>), dan langsung diterapkan ke Navbar, Kartu Hero, Kartu QRIS Rekber, dan Footer.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- KATALOG HP & FILTER REKOMENDASI BINTANG    -->
+    <!-- ========================================== -->
+    <section id="katalog" class="py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-brand-600 bg-brand-50 border border-brand-200 px-3 py-1 rounded-full">
+                        Stok Wilayah Kabupaten Subang
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Katalog Handphone & Rekomendasi Penjual</h2>
+                    <p class="text-sm text-slate-600 mt-1">Pilih unit, tanya stok gratis ke Admin, atau langsung <strong class="text-amber-600">Kunci Unit Rp5.000</strong> via QRIS (memotong harga saat deal).</p>
+                </div>
+                <div class="text-xs sm:text-sm font-semibold text-slate-600 bg-white border border-slate-200 px-4 py-2.5 rounded-xl shadow-sm self-start md:self-auto">
+                    Menampilkan <span id="resultCount" class="font-extrabold text-brand-600">0</span> unit tersedia
+                </div>
+            </div>
+
+            <!-- Bar Pencarian, Urutan Bintang & Filter -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+                    <div class="relative lg:col-span-2">
+                        <input type="text" id="searchInput" placeholder="Cari tipe HP, Kode (SBG-101), atau nama penjual..."
+                            class="w-full bg-slate-50 border border-slate-200 focus:border-brand-600 focus:bg-white rounded-xl pl-10 pr-4 py-2.5 text-sm outline-none transition-all">
+                        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+                        </svg>
+                    </div>
+
+                    <select id="sortFilter" class="w-full bg-amber-50/70 border border-amber-300 focus:border-amber-500 rounded-xl px-3.5 py-2.5 text-sm font-bold text-slate-800 outline-none">
+                        <option value="TOP_RATED">★ Rekomendasi Bintang Tertinggi</option>
+                        <option value="NEWEST">Terbaru Ditambahkan</option>
+                        <option value="PRICE_ASC">Harga Terendah</option>
+                        <option value="PRICE_DESC">Harga Tertinggi</option>
+                    </select>
+
+                    <select id="conditionFilter" class="w-full bg-slate-50 border border-slate-200 focus:border-brand-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm font-medium text-slate-700 outline-none">
+                        <option value="ALL">Semua Kondisi</option>
+                        <option value="Baru">Baru (BNIB / Segel)</option>
+                        <option value="Bekas Mulus">Bekas Mulus (Like New)</option>
+                        <option value="Bekas Pemakaian">Bekas Pemakaian Normal</option>
+                    </select>
+
+                    <select id="locationFilter" class="w-full bg-slate-50 border border-slate-200 focus:border-brand-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm font-medium text-slate-700 outline-none">
+                        <option value="ALL">Semua Kecamatan Subang</option>
+                        <option value="Subang Kota">Subang Kota</option>
+                        <option value="Pagaden">Pagaden</option>
+                        <option value="Pamanukan">Pamanukan</option>
+                        <option value="Kalijati">Kalijati</option>
+                        <option value="Ciasem">Ciasem</option>
+                        <option value="Purwadadi">Purwadadi</option>
+                        <option value="Jalancagak">Jalancagak</option>
+                        <option value="Dawuan">Dawuan</option>
+                    </select>
+                </div>
+
+                <!-- Pill Filter Merek & Reset -->
+                <div class="flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-2 overflow-x-auto pb-1" id="brandFilterContainer">
+                        <button type="button" data-brand="ALL" class="brand-pill active shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-brand-600 text-white transition-all">Semua Merek</button>
+                        <button type="button" data-brand="Apple" class="brand-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Apple iPhone</button>
+                        <button type="button" data-brand="Samsung" class="brand-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Samsung</button>
+                        <button type="button" data-brand="Xiaomi" class="brand-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Xiaomi / POCO</button>
+                        <button type="button" data-brand="OPPO" class="brand-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">OPPO</button>
+                        <button type="button" data-brand="Vivo" class="brand-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Vivo</button>
+                        <button type="button" data-brand="Realme" class="brand-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Realme</button>
+                    </div>
+                    <button type="button" onclick="resetFilters()" class="shrink-0 text-xs font-bold text-slate-500 hover:text-brand-600 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 transition-colors">
+                        Reset
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid Produk -->
+            <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+
+            <!-- Empty State -->
+            <div id="emptyCatalogState" class="hidden bg-white rounded-3xl border border-slate-200 p-10 text-center space-y-3">
+                <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto">
+                    <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">Unit HP Tidak Ditemukan</h3>
+                <p class="text-sm text-slate-500 max-w-md mx-auto">Coba ubah kata kunci pencarian, pilih kecamatan lain di Subang, atau tanyakan stok unit pesanan langsung ke Admin.</p>
+                <div class="pt-2 flex justify-center gap-3">
+                    <button type="button" onclick="resetFilters()" class="bg-slate-900 text-white text-xs font-bold px-4 py-2.5 rounded-xl">Tampilkan Semua Unit</button>
+                    <button type="button" onclick="contactGeneralAdmin()" class="bg-wa-600 text-white text-xs font-bold px-4 py-2.5 rounded-xl">Request Unit ke Admin</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SOP TRANSAKSI, TANDA JADI & SKEMA KOMISI   -->
+    <!-- ========================================== -->
+    <section id="sop-komisi" class="bg-white border-t border-slate-200 py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            <div class="text-center max-w-3xl mx-auto space-y-2">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-700 bg-brand-50 border border-brand-200 px-3 py-1 rounded-full">
+                    Standar Operasional Prosedur (SOP) Resmi
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Alur Transaksi 4 Tahap, Kunci Unit Rp5.000 & Komisi Admin</h2>
+                <p class="text-sm text-slate-600">
+                    Dirancang agar pembeli aman dari penipuan, penjual serius terhubung dengan pembeli valid, dan biaya admin transparan sejak awal.
+                </p>
+            </div>
+
+            <!-- 4 Tahap SOP Transaksi -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="bg-slate-50 border border-slate-200 rounded-3xl p-5 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="w-8 h-8 rounded-xl bg-brand-600 text-white font-extrabold text-sm flex items-center justify-center">1</span>
+                        <span class="text-[11px] font-extrabold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">GRATIS</span>
+                    </div>
+                    <h3 class="text-base font-extrabold text-slate-900">Cek Stok Gratis via Admin WA</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Klik <strong>Beli / Tanya Admin</strong> pada unit pilihan Anda. Admin (<strong>0821-1940-0100</strong>) mengecek ketersediaan & kondisi terbaru ke pemilik secara gratis tanpa biaya apa pun.
+                    </p>
+                </div>
+
+                <div class="bg-amber-50/60 border border-amber-200 rounded-3xl p-5 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="w-8 h-8 rounded-xl bg-amber-500 text-slate-950 font-extrabold text-sm flex items-center justify-center">2</span>
+                        <span class="text-[11px] font-extrabold text-amber-900 bg-amber-200/70 px-2.5 py-0.5 rounded-full">TANDA JADI Rp5.000</span>
+                    </div>
+                    <h3 class="text-base font-extrabold text-slate-900">Kunci Unit & Hold 3–6 Jam</h3>
+                    <p class="text-xs text-slate-700 leading-relaxed">
+                        Jika unit ready dan Anda siap lanjut, bayar <strong>Tanda Jadi Rp5.000</strong> via QRIS <em>Jasa Suruh Indonesia</em>. Unit dikunci (hold 3–6 jam) & admin meminta video cek fisik terbaru dari penjual.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-3xl p-5 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="w-8 h-8 rounded-xl bg-brand-600 text-white font-extrabold text-sm flex items-center justify-center">3</span>
+                        <span class="text-[11px] font-extrabold text-brand-700 bg-brand-50 border border-brand-200 px-2.5 py-0.5 rounded-full">REKBER / COD SUBANG</span>
+                    </div>
+                    <h3 class="text-base font-extrabold text-slate-900">Rekber QRIS atau COD Aman</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Pelunasan dilakukan via <strong>Rekber QRIS Jasa Suruh Indonesia</strong> (sisa harga sudah dipotong Rp5.000) atau COD di titik aman wilayah Subang sesuai arahan Admin.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-3xl p-5 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="w-8 h-8 rounded-xl bg-emerald-600 text-white font-extrabold text-sm flex items-center justify-center">4</span>
+                        <span class="text-[11px] font-extrabold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">CAIR & RATING ★</span>
+                    </div>
+                    <h3 class="text-base font-extrabold text-slate-900">Pencairan & Upload Rating</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Setelah unit dicek & deal, dana diteruskan ke penjual (dipotong komisi admin <strong>Rp15rb / Rp20rb / Maks Rp50rb</strong>), lalu transaksi dicatat beserta <strong>rating bintang penjual</strong>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Tabel Skema Komisi & Aturan Tanda Jadi Rp5.000 -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+                <!-- Kolom Kiri: Tabel Skema Komisi Admin -->
+                <div class="lg:col-span-6 bg-slate-900 text-white rounded-3xl p-6 space-y-4 shadow-lg">
+                    <div class="flex items-center justify-between border-b border-slate-700 pb-3">
+                        <h3 class="text-base sm:text-lg font-extrabold text-emerald-400">Skema Komisi Transaksi Sukses</h3>
+                        <span class="text-xs font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2.5 py-1 rounded-lg">
+                            Maksimal Rp50.000
+                        </span>
+                    </div>
+                    <div class="overflow-hidden rounded-2xl border border-slate-700">
+                        <table class="w-full text-left text-xs sm:text-sm">
+                            <thead>
+                                <tr class="bg-slate-950 text-slate-300 border-b border-slate-700">
+                                    <th class="py-3 px-4 font-bold">Rentang Harga Handphone</th>
+                                    <th class="py-3 px-4 font-bold text-right">Komisi Admin</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-800 bg-slate-800/50">
+                                <tr>
+                                    <td class="py-3 px-4 text-slate-200">Harga di bawah <strong>Rp1.000.000</strong> (&lt; Rp1jt)</td>
+                                    <td class="py-3 px-4 text-right font-extrabold text-emerald-400">Rp15.000</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 text-slate-200">Harga <strong>Rp1.000.000 – Rp3.000.000</strong></td>
+                                    <td class="py-3 px-4 text-right font-extrabold text-emerald-400">Rp20.000</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 text-slate-200">Harga di atas <strong>Rp3.000.000</strong> (&gt; Rp3jt)</td>
+                                    <td class="py-3 px-4 text-right font-extrabold text-amber-400">Rp50.000 (Maks)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        * Berapapun harga HP di atas Rp3.000.000 (misal Rp5 juta, Rp8 juta, atau Rp12 juta), komisi admin tetap dikunci <strong>maksimal Rp50.000</strong>.
+                    </p>
+                </div>
+
+                <!-- Kolom Kanan: Aturan Adil Tanda Jadi / Kunci Unit Rp5.000 -->
+                <div class="lg:col-span-6 bg-amber-50 border border-amber-200 rounded-3xl p-6 space-y-4">
+                    <div class="flex items-center justify-between border-b border-amber-200 pb-3">
+                        <h3 class="text-base sm:text-lg font-extrabold text-amber-950">Aturan Tanda Jadi / Kunci Unit (Rp5.000)</h3>
+                        <span class="text-xs font-extrabold bg-amber-400 text-slate-950 px-2.5 py-1 rounded-lg">
+                            Semua Harga HP
+                        </span>
+                    </div>
+                    <ul class="space-y-2.5 text-xs sm:text-sm text-amber-950">
+                        <li class="flex items-start gap-2.5">
+                            <span class="font-extrabold text-emerald-700 mt-0.5">✓</span>
+                            <span><strong>Jika Transaksi DEAL:</strong> Tanda jadi <strong>Rp5.000 langsung MEMOTONG harga HP</strong> (pembeli cukup membayar sisa harga unit).</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="font-extrabold text-rose-700 mt-0.5">✕</span>
+                            <span><strong>Jika Pembeli BATAL Sepihak / PHP:</strong> Uang tanda jadi <strong>Rp5.000 hangus</strong> sebagai biaya administrasi &amp; operasional admin.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="font-extrabold text-brand-700 mt-0.5">↺</span>
+                            <span><strong>Jika Batal Karena PENJUAL:</strong> Apabila unit ternyata sudah laku duluan, penjual tidak merespons, atau kondisi fisik/fungsi tidak sesuai deskripsi iklan saat dicek, <strong>Rp5.000 di-REFUND 100%</strong> ke pembeli atau dialihkan ke unit lain.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- MENU GALERI BUKTI TRANSAKSI SUKSES         -->
+    <!-- ========================================== -->
+    <section id="transaksi-sukses" class="bg-slate-50 border-t border-slate-200 py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div class="space-y-2">
+                    <div class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+                        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                        Jejak Transaksi Nyata Kabupaten Subang
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Galeri Bukti Transaksi Sukses & Ulasan Pembeli</h2>
+                    <p class="text-sm text-slate-600 max-w-2xl">
+                        Dokumentasi serah terima COD & pembayaran Rekber QRIS yang telah berhasil dikawal Admin. Setiap transaksi terverifikasi otomatis meningkatkan <strong>rating bintang penjual</strong>.
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3">
+                    <div class="bg-white border border-slate-200 px-4 py-2.5 rounded-xl text-xs font-bold text-slate-700 shadow-sm">
+                        Total Bukti Tercatat: <span id="txTotalCount" class="text-emerald-600 font-extrabold">0</span> Transaksi
+                    </div>
+                    <button type="button" onclick="openUploadTxModal()" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-md transition-all">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/>
+                        </svg>
+                        <span>+ Upload Bukti Transaksi</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid Kartu Bukti Transaksi Sukses -->
+            <div id="transactionGalleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+
+            <!-- Banner Ajakan Titip Jual -->
+            <div class="bg-gradient-to-r from-brand-700 to-slate-900 rounded-3xl p-6 sm:p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+                <div class="space-y-2 text-center md:text-left">
+                    <h3 class="text-xl sm:text-2xl font-extrabold">Ingin Jual HP Anda & Bangun Reputasi Bintang di Subang?</h3>
+                    <p class="text-sm text-slate-200 max-w-xl">
+                        Input unit HP Anda sendiri sekarang! Pembeli yang serius akan mengunci unit Anda dengan Tanda Jadi Rp5.000 via Admin sehingga bebas dari calon pembeli PHP.
+                    </p>
+                </div>
+                <button type="button" onclick="openSellModal()" class="shrink-0 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-6 py-3.5 rounded-2xl shadow-lg transition-all text-sm sm:text-base">
+                    + Pasang Iklan HP Sekarang
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- REKENING BERSAMA (REKBER) QRIS RESMI       -->
+    <!-- ========================================== -->
+    <section id="rekber-qris" class="bg-white border-t border-slate-200 py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-rose-600 bg-rose-50 border border-rose-200 px-3 py-1 rounded-full">
+                    Pembayaran Terpusat Admin (0821-1940-0100)
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">Rekening Bersama (Rekber) & Tanda Jadi QRIS Resmi</h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-2">
+                    Pembayaran <strong>Tanda Jadi Rp5.000</strong> maupun <strong>Rekber Lunas</strong> dilakukan melalui QRIS Standar Pembayaran Nasional atas nama <strong>Jasa Suruh Indonesia</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Kartu Poster QRIS Resmi -->
+                <div class="lg:col-span-6 flex justify-center">
+                    <div class="w-full max-w-md bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden relative">
+                        <svg class="absolute inset-0 w-full h-full opacity-[0.04] pointer-events-none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <pattern id="qrisBgPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                                    <path d="M0 20h40M20 0v40M10 10h20v20H10z" fill="none" stroke="#0f172a" stroke-width="2"/>
+                                </pattern>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#qrisBgPattern)"/>
+                        </svg>
+
+                        <div class="absolute top-1/3 -left-16 w-28 h-28 bg-rose-600 rotate-45 pointer-events-none"></div>
+                        <div class="absolute -bottom-16 -right-16 w-44 h-44 bg-rose-600 rotate-45 pointer-events-none"></div>
+
+                        <div class="p-5 sm:p-6 relative z-10">
+                            <div class="flex items-center justify-between border-b border-slate-200 pb-3.5 mb-4">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="bg-slate-950 text-white font-black tracking-tighter text-lg px-2.5 py-0.5 rounded">QRIS</span>
+                                    <div class="leading-tight">
+                                        <span class="block text-[11px] font-extrabold text-slate-900">QR Code Standar</span>
+                                        <span class="block text-[10px] font-semibold text-slate-600">Pembayaran Nasional</span>
+                                    </div>
+                                </div>
+                                <div class="inline-flex items-center gap-1 bg-rose-50 text-rose-700 border border-rose-200 font-black text-xs px-2.5 py-1 rounded">
+                                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 2L4 7v10l8 5 8-5V7l-8-5zm0 4.2L16.5 9 12 11.8 7.5 9 12 6.2z"/>
+                                    </svg>
+                                    GPN
+                                </div>
+                            </div>
+
+                            <div class="text-center space-y-1 mb-4">
+                                <div class="inline-flex items-center gap-2 bg-slate-50 border border-slate-200 px-3 py-1 rounded-full mb-1">
+                                    <div id="qrisCardLogoBox" class="w-5 h-5 flex items-center justify-center overflow-hidden"></div>
+                                    <span class="text-[10px] font-extrabold text-[#0F294A] tracking-tight">Subang Gadget • Rekber Resmi</span>
+                                </div>
+                                <h3 class="text-xl font-extrabold text-slate-900 tracking-tight">Jasa Suruh Indonesia</h3>
+                                <p class="text-xs sm:text-sm font-mono font-bold text-slate-700">NMID : ID1026589658958</p>
+                                <p class="text-xs font-mono font-extrabold text-slate-800 tracking-widest">A01</p>
+                            </div>
+
+                            <div id="mainQrisVisualBox" class="bg-white p-3 rounded-2xl border-2 border-slate-900/15 shadow-inner flex items-center justify-center mx-auto w-60 h-60"></div>
+
+                            <div class="text-center mt-4 space-y-1">
+                                <p class="text-xs font-extrabold tracking-wider text-slate-900 uppercase">SATU QRIS UNTUK SEMUA</p>
+                                <p class="text-[11px] text-slate-600">
+                                    Cek aplikasi penyelenggara di: <span class="font-semibold text-slate-800">www.aspi-qris.id</span>
+                                </p>
+                            </div>
+
+                            <div class="mt-5 pt-3 border-t border-slate-200 flex flex-col sm:flex-row sm:items-end justify-between gap-3 text-[10px]">
+                                <div class="font-mono text-slate-600 leading-relaxed bg-white/80 px-2 py-1 rounded">
+                                    <div>Dicetak oleh: <strong class="text-slate-900">93600915</strong></div>
+                                    <div>Versi cetak: <strong class="text-slate-900">1.0.07.11.26</strong></div>
+                                </div>
+                                <div class="bg-rose-600 text-white rounded-xl px-3 py-2 shadow-sm self-start sm:self-auto">
+                                    <div class="text-[9px] font-bold uppercase tracking-wider mb-1 text-rose-100">Cara bayar dengan QRIS:</div>
+                                    <div class="flex items-center gap-2 text-[10px] font-bold">
+                                        <span>1. Buka App QRIS</span>
+                                        <span>•</span>
+                                        <span>2. Scan & Cek</span>
+                                        <span>•</span>
+                                        <span>3. Bayar</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panduan Rekber & Upload QRIS Asli -->
+                <div class="lg:col-span-6 space-y-5">
+                    <div class="bg-slate-50 rounded-3xl border border-slate-200 p-6 shadow-sm space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <h3 class="text-lg font-extrabold text-slate-900">Cara Pembayaran via QRIS Resmi</h3>
+                            <span class="text-xs font-mono font-bold bg-white border border-slate-200 text-slate-700 px-2.5 py-1 rounded-lg">NMID: ID1026589658958</span>
+                        </div>
+                        <ol class="space-y-3 text-sm text-slate-600">
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">1</span>
+                                <span><strong>Tanda Jadi / Kunci Unit (Rp5.000):</strong> Scan QRIS <em>Jasa Suruh Indonesia</em> sebesar <strong>Rp5.000</strong> setelah stok dikonfirmasi Admin agar unit di-hold 3–6 jam (memotong harga saat deal).</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+                                <span><strong>Pelunasan Rekber QRIS:</strong> Scan QRIS untuk sisa pembayaran harga unit melalui M-Banking atau E-Wallet (DANA, OVO, GoPay, ShopeePay, BCA, BRI, Mandiri, BNI).</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+                                <span>Kirim screenshot bukti pembayaran ke WhatsApp Admin (<strong>0821-1940-0100</strong>) untuk pengawalan serah terima hingga selesai.</span>
+                            </li>
+                        </ol>
+                        <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                            <button type="button" onclick="openRekberModal(null, 'LOCK')" class="flex-1 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold py-3 px-4 rounded-xl text-sm shadow-sm transition-all">
+                                Bayar Tanda Jadi Rp5.000
+                            </button>
+                            <button type="button" onclick="confirmRekberToAdmin('FULL')" class="flex-1 bg-wa-600 hover:bg-wa-500 text-white font-bold py-3 px-4 rounded-xl text-sm shadow-md transition-all">
+                                Kirim Bukti ke WA Admin
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 rounded-3xl border border-slate-200 p-5 shadow-sm space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-700">Ganti / Upload Gambar QRIS Asli (Opsional)</h4>
+                            <button type="button" onclick="resetQrisToDefault()" class="text-xs font-bold text-brand-600 hover:underline">Pulihkan QRIS Bawaan</button>
+                        </div>
+                        <p class="text-xs text-slate-500">
+                            Jika Admin ingin menempelkan file gambar poster QRIS asli dari galeri HP/komputer, unggah file gambar di bawah ini:
+                        </p>
+                        <input type="file" id="qrisUploadInput" accept="image/*" onchange="handleQrisUpload(event)"
+                            class="block w-full text-xs text-slate-500 file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-brand-50 file:text-brand-700 hover:file:bg-brand-100 cursor-pointer">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- FOOTER                                     -->
+    <!-- ========================================== -->
+    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-5 text-xs sm:text-sm">
+            <div class="flex items-center gap-3.5">
+                <div id="footerLogoBox" class="w-12 h-12 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-md shrink-0 overflow-hidden"></div>
+                <div>
+                    <span class="font-extrabold text-white text-base tracking-tight">Subang <span class="text-brand-500">Gadget</span></span>
+                    <span class="block text-[10px] font-extrabold uppercase tracking-wider text-emerald-400">PASAR HP TERPERCAYA SUBANG</span>
+                    <p class="text-xs text-slate-500 mt-1">Platform Jual Beli Handphone Baru & Bekas Kabupaten Subang — Satu Pintu Admin.</p>
+                </div>
+            </div>
+            <div class="text-center sm:text-right space-y-1">
+                <p class="text-slate-300 font-semibold">Admin Resmi & Rekber: <span class="text-emerald-400 font-mono">0821-1940-0100</span></p>
+                <p class="text-xs text-slate-500">QRIS Rekber: Jasa Suruh Indonesia (NMID: ID1026589658958)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- TOMBOL WHATSAPP MELAYANG (FLOATING WA)     -->
+    <!-- ========================================== -->
+    <button type="button" onclick="contactGeneralAdmin()" title="Hubungi Admin Subang Gadget (0821-1940-0100)"
+        class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 bg-wa-600 hover:bg-wa-500 text-white font-extrabold px-4 py-3.5 rounded-full shadow-2xl shadow-wa-600/40 hover:scale-105 transition-all">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.49 0 .16 5.33.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.32-1.66a11.87 11.87 0 0 0 5.75 1.47h.01c6.58 0 11.91-5.33 11.91-11.91 0-3.18-1.24-6.17-3.47-8.42zM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.65-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 7c0 5.45-4.44 9.88-9.88 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+        </svg>
+        <span class="hidden sm:inline text-sm">Admin WA</span>
+    </button>
+
+    <!-- ========================================== -->
+    <!-- MODAL 1: DETAIL PRODUK & RINCIAN BIAYA     -->
+    <!-- ========================================== -->
+    <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/75 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-slate-200">
+            <div class="sticky top-0 z-10 bg-white/95 backdrop-blur-sm px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-600">Detail Unit, Kalkulator Tanda Jadi & Reputasi Penjual</span>
+                <button type="button" onclick="closeProductModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+            <div id="productModalBody" class="p-6"></div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MODAL 2: FORM PASANG IKLAN HP (PENJUAL)    -->
+    <!-- ========================================== -->
+    <div id="sellModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/75 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-slate-200">
+            <div class="sticky top-0 z-10 bg-white/95 backdrop-blur-sm px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+                <div>
+                    <h3 class="text-lg font-extrabold text-slate-900">Pasang Iklan HP Anda</h3>
+                    <p class="text-xs text-slate-500">Data pemilik disimpan aman & hanya diakses Admin saat ada pembeli.</p>
+                </div>
+                <button type="button" onclick="closeSellModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+
+            <form id="sellForm" onsubmit="handleSellSubmit(event)" class="p-6 space-y-5">
+                <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-4 space-y-3">
+                    <div class="text-xs font-extrabold uppercase tracking-wider text-amber-900">
+                        1. Identitas Pemilik Barang (Rahasia — Khusus Pelacakan Admin)
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Nama Lengkap Pemilik *</label>
+                            <input type="text" id="sellerName" required placeholder="Contoh: Rizky Pratama"
+                                class="w-full bg-white border border-slate-200 focus:border-brand-600 rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">No. WhatsApp Pemilik *</label>
+                            <input type="tel" id="sellerPhone" required placeholder="Contoh: 081234567890"
+                                class="w-full bg-white border border-slate-200 focus:border-brand-600 rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Kecamatan di Subang *</label>
+                            <select id="sellerLocation" required class="w-full bg-white border border-slate-200 focus:border-brand-600 rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                                <option value="Subang Kota">Subang Kota</option>
+                                <option value="Pagaden">Pagaden</option>
+                                <option value="Pamanukan">Pamanukan</option>
+                                <option value="Kalijati">Kalijati</option>
+                                <option value="Ciasem">Ciasem</option>
+                                <option value="Purwadadi">Purwadadi</option>
+                                <option value="Jalancagak">Jalancagak</option>
+                                <option value="Dawuan">Dawuan</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Patokan Alamat COD *</label>
+                            <input type="text" id="sellerAddress" required placeholder="Contoh: Dekat Alun-Alun Subang / Pasar"
+                                class="w-full bg-white border border-slate-200 focus:border-brand-600 rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-3">
+                    <div class="text-xs font-extrabold uppercase tracking-wider text-brand-700">
+                        2. Detail Spesifikasi Unit HP (Tayang di Katalog)
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Merek HP *</label>
+                            <select id="hpBrand" required class="w-full bg-slate-50 border border-slate-200 focus:border-brand-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                                <option value="Apple">Apple</option>
+                                <option value="Samsung">Samsung</option>
+                                <option value="Xiaomi">Xiaomi</option>
+                                <option value="OPPO">OPPO</option>
+                                <option value="Vivo">Vivo</option>
+                                <option value="Realme">Realme</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Tipe & Kapasitas *</label>
+                            <input type="text" id="hpModel" required placeholder="Contoh: iPhone 13 128GB Midnight"
+                                class="w-full bg-slate-50 border border-slate-200 focus:border-brand-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Kondisi Unit *</label>
+                            <select id="hpCondition" required class="w-full bg-slate-50 border border-slate-200 focus:border-brand-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                                <option value="Bekas Mulus">Bekas Mulus (Like New)</option>
+                                <option value="Baru">Baru (BNIB / Segel)</option>
+                                <option value="Bekas Pemakaian">Bekas Pemakaian Normal</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Harga Jual (Rp) *</label>
+                            <input type="number" id="hpPrice" required min="100000" step="10000" oninput="updateSellCommissionPreview()" placeholder="Contoh: 7500000"
+                                class="w-full bg-slate-50 border border-slate-200 focus:border-brand-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                            <p id="sellCommissionPreview" class="text-[11px] font-bold text-emerald-700 mt-1">
+                                Komisi Admin: Rp15.000 (&lt;1jt) • Rp20.000 (1jt–3jt) • Maks Rp50.000 (&gt;3jt)
+                            </p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Kelengkapan & Deskripsi Minus/Plus *</label>
+                        <textarea id="hpDesc" rows="3" required placeholder="Contoh: Fullset dus + kabel ori, BH 89%, iCloud aman, tidak ada kendala, siap cek sepuasnya saat COD."
+                            class="w-full bg-slate-50 border border-slate-200 focus:border-brand-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none"></textarea>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Upload Foto HP (Opsional — Otomatis Pakai Ilustrasi Jika Kosong)</label>
+                        <input type="file" id="hpPhotoInput" accept="image/*" onchange="handlePhotoUpload(event)"
+                            class="block w-full text-xs text-slate-500 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-brand-50 file:text-brand-700 hover:file:bg-brand-100 cursor-pointer">
+                        <div id="photoPreviewContainer" class="hidden mt-3 flex items-center gap-3 bg-slate-50 p-2.5 rounded-xl border border-slate-200">
+                            <img id="photoPreviewImg" src="" alt="Preview Foto HP" class="w-16 h-16 object-cover rounded-lg">
+                            <div class="text-xs text-slate-600">
+                                <p class="font-bold text-slate-800">Foto siap diunggah</p>
+                                <button type="button" onclick="clearUploadedPhoto()" class="text-rose-600 font-semibold hover:underline mt-0.5">Hapus foto</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                    <button type="submit" class="flex-1 bg-brand-600 hover:bg-brand-700 text-white font-extrabold py-3.5 px-5 rounded-2xl shadow-lg transition-all text-sm">
+                        Tayangkan Iklan ke Katalog Sekarang
+                    </button>
+                    <button type="button" onclick="closeSellModal()" class="sm:w-32 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-3.5 px-4 rounded-2xl text-sm">
+                        Batal
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MODAL 3: UPLOAD BUKTI TRANSAKSI SUKSES     -->
+    <!-- ========================================== -->
+    <div id="uploadTxModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/75 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-slate-200">
+            <div class="sticky top-0 z-10 bg-white/95 backdrop-blur-sm px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+                <div>
+                    <h3 class="text-lg font-extrabold text-slate-900">Upload Bukti Transaksi Sukses</h3>
+                    <p class="text-xs text-slate-500">Foto COD / bukti transfer Rekber QRIS & beri rating bintang penjual.</p>
+                </div>
+                <button type="button" onclick="closeUploadTxModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+
+            <form id="uploadTxForm" onsubmit="handleTxSubmit(event)" class="p-6 space-y-4">
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-2">
+                    <label class="block text-xs font-extrabold text-slate-700">Pilih Unit / Penjual Terdaftar (Opsional — Isi Otomatis)</label>
+                    <select id="txUnitSelect" onchange="handleTxUnitSelectChange()"
+                        class="w-full bg-white border border-slate-200 focus:border-emerald-600 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm outline-none">
+                        <option value="">-- Input Manual / Pilih dari Daftar Unit Katalog --</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Upload Foto Bukti Transaksi (Serah Terima COD / Struk QRIS)</label>
+                    <input type="file" id="txPhotoInput" accept="image/*" onchange="handleTxPhotoUpload(event)"
+                        class="block w-full text-xs text-slate-500 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-emerald-50 file:text-emerald-700 hover:file:bg-emerald-100 cursor-pointer">
+                    <div id="txPhotoPreviewContainer" class="hidden mt-3 flex items-center gap-3 bg-emerald-50/70 p-2.5 rounded-xl border border-emerald-200">
+                        <img id="txPhotoPreviewImg" src="" alt="Preview Bukti Transaksi" class="w-20 h-16 object-cover rounded-lg border border-emerald-300">
+                        <div class="text-xs text-slate-600">
+                            <p class="font-bold text-emerald-900">Foto bukti siap ditampilkan</p>
+                            <button type="button" onclick="clearTxUploadedPhoto()" class="text-rose-600 font-semibold hover:underline mt-0.5">Ganti / hapus foto</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Nama Penjual *</label>
+                        <input type="text" id="txSellerName" required placeholder="Contoh: Rizky Pratama"
+                            class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Tipe HP Terjual *</label>
+                        <input type="text" id="txHpModel" required placeholder="Contoh: iPhone 13 128GB"
+                            class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Kecamatan COD di Subang *</label>
+                        <select id="txLocation" required class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                            <option value="Subang Kota">Subang Kota</option>
+                            <option value="Pagaden">Pagaden</option>
+                            <option value="Pamanukan">Pamanukan</option>
+                            <option value="Kalijati">Kalijati</option>
+                            <option value="Ciasem">Ciasem</option>
+                            <option value="Purwadadi">Purwadadi</option>
+                            <option value="Jalancagak">Jalancagak</option>
+                            <option value="Dawuan">Dawuan</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Nominal Transaksi (Rp) *</label>
+                        <input type="number" id="txAmount" required min="100000" step="10000" placeholder="Contoh: 7650000"
+                            class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Metode Transaksi *</label>
+                        <select id="txMethod" required class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                            <option value="Rekber QRIS + COD">Rekber QRIS + COD Admin</option>
+                            <option value="Rekber QRIS">Rekber QRIS (Jasa Suruh Indonesia)</option>
+                            <option value="COD via Admin">COD Dikawal Admin Subang</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Nama Pembeli (Inisial) *</label>
+                        <input type="text" id="txBuyerName" required placeholder="Contoh: Kang Dani (Subang)"
+                            class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none">
+                    </div>
+                </div>
+
+                <!-- Rating Bintang Interaktif -->
+                <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-4 space-y-2">
+                    <div class="flex items-center justify-between">
+                        <label class="text-xs font-extrabold uppercase tracking-wider text-amber-900">
+                            Beri Rating Bintang untuk Penjual *
+                        </label>
+                        <span id="txStarLabel" class="text-xs font-extrabold text-amber-700">★ 5.0 (Sangat Direkomendasikan)</span>
+                    </div>
+                    <div class="flex items-center gap-2" id="starRatingSelector">
+                        <button type="button" data-star="1" onclick="setTxStarRating(1)" class="tx-star-btn text-3xl text-amber-400 hover:scale-110 transition-transform">★</button>
+                        <button type="button" data-star="2" onclick="setTxStarRating(2)" class="tx-star-btn text-3xl text-amber-400 hover:scale-110 transition-transform">★</button>
+                        <button type="button" data-star="3" onclick="setTxStarRating(3)" class="tx-star-btn text-3xl text-amber-400 hover:scale-110 transition-transform">★</button>
+                        <button type="button" data-star="4" onclick="setTxStarRating(4)" class="tx-star-btn text-3xl text-amber-400 hover:scale-110 transition-transform">★</button>
+                        <button type="button" data-star="5" onclick="setTxStarRating(5)" class="tx-star-btn text-3xl text-amber-400 hover:scale-110 transition-transform">★</button>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Ulasan Singkat Pembeli *</label>
+                    <textarea id="txReview" rows="2" required placeholder="Contoh: Unit mulus sesuai foto, tanda jadi Rp5rb langsung potong harga HP saat COD di Subang Kota!"
+                        class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-600 focus:bg-white rounded-xl px-3.5 py-2.5 text-sm outline-none"></textarea>
+                </div>
+
+                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                    <button type="submit" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-3.5 px-5 rounded-2xl shadow-lg transition-all text-sm">
+                        Simpan Bukti Transaksi & Update Rating Bintang
+                    </button>
+                    <button type="button" onclick="closeUploadTxModal()" class="sm:w-28 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-3.5 px-4 rounded-2xl text-sm">
+                        Batal
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MODAL 4: KONFIRMASI IKLAN BERHASIL TAYANG  -->
+    <!-- ========================================== -->
+    <div id="successPostModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/75 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 text-center space-y-4 shadow-2xl border border-slate-200">
+            <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+                <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-slate-900">Iklan HP Berhasil Tayang!</h3>
+            <p class="text-sm text-slate-600" id="successPostMessage"></p>
+            <div class="flex flex-col gap-2 pt-2">
+                <button type="button" id="notifyAdminNewUnitBtn" class="w-full bg-wa-600 hover:bg-wa-500 text-white font-bold py-3 px-4 rounded-xl text-sm shadow-md">
+                    Lapor Kode Unit ke Admin WA
+                </button>
+                <button type="button" onclick="closeSuccessPostModal()" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-2.5 px-4 rounded-xl text-sm">
+                    Lihat di Katalog
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MODAL 5: LOGIN MODE ADMIN (PIN: Iwan6464)  -->
+    <!-- ========================================== -->
+    <div id="adminLoginModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/75 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-sm w-full p-6 space-y-4 shadow-2xl border border-slate-200">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                <h3 class="text-lg font-extrabold text-slate-900">Login Mode Admin</h3>
+                <button type="button" onclick="closeAdminLoginModal()" class="p-1.5 rounded-xl text-slate-400 hover:text-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+            <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">Masukkan PIN Administrator</label>
+                    <input type="password" id="adminPinInput" required autocomplete="off" placeholder="••••••••"
+                        class="w-full bg-slate-50 border border-slate-300 focus:border-brand-600 rounded-xl px-4 py-3 text-center font-mono text-base tracking-widest outline-none">
+                    <p id="adminPinError" class="hidden text-xs font-bold text-rose-600 mt-1.5 text-center">
+                        PIN salah! Akses ditolak.
+                    </p>
+                </div>
+                <button type="submit" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 rounded-xl text-sm transition-colors">
+                    Buka Panel Pelacakan Admin
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MODAL 6: POP-UP QRIS (MODE TANDA JADI & LUNAS) -->
+    <!-- ========================================== -->
+    <div id="rekberModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/75 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-md w-full max-h-[92vh] overflow-y-auto p-5 sm:p-6 shadow-2xl border border-slate-200 space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                <div>
+                    <h3 class="text-lg font-extrabold text-slate-900">Pembayaran QRIS Subang Gadget</h3>
+                    <p class="text-xs text-slate-500">Jasa Suruh Indonesia • NMID: ID1026589658958</p>
+                </div>
+                <button type="button" onclick="closeRekberModal()" class="p-1.5 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+
+            <!-- Pemilih Mode Pembayaran QRIS -->
+            <div class="grid grid-cols-2 gap-2 bg-slate-100 p-1.5 rounded-2xl">
+                <button type="button" id="qrisModeLockBtn" onclick="setQrisPaymentMode('LOCK')"
+                    class="py-2 px-3 rounded-xl text-xs font-extrabold bg-amber-400 text-slate-950 shadow-sm transition-all">
+                    🔒 Tanda Jadi Rp5.000
+                </button>
+                <button type="button" id="qrisModeFullBtn" onclick="setQrisPaymentMode('FULL')"
+                    class="py-2 px-3 rounded-xl text-xs font-bold text-slate-600 hover:text-slate-900 transition-all">
+                    💳 Rekber Lunas
+                </button>
+            </div>
+
+            <!-- Rincian Nominal & Aturan Mode Terpilih -->
+            <div id="rekberModalUnitInfo" class="rounded-2xl p-3.5 text-xs space-y-1.5 border"></div>
+
+            <!-- Kartu QRIS -->
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center space-y-2">
+                <div class="flex items-center justify-between text-[10px] font-extrabold text-slate-700 border-b border-slate-200 pb-2">
+                    <span>QRIS STANDAR NASIONAL</span>
+                    <span class="text-rose-600">GPN</span>
+                </div>
+                <div class="text-base font-extrabold text-slate-900 pt-1">Jasa Suruh Indonesia</div>
+                <div class="text-xs font-mono font-bold text-slate-700">NMID : ID1026589658958 • A01</div>
+                <div id="modalQrisVisualBox" class="w-52 h-52 mx-auto bg-white p-2.5 rounded-xl border border-slate-200 flex items-center justify-center"></div>
+                <div class="text-[11px] font-extrabold text-slate-800 uppercase">SATU QRIS UNTUK SEMUA</div>
+                <div class="text-[10px] font-mono text-slate-500">Dicetak oleh: 93600915 • Versi cetak: 1.0.07.11.26</div>
+            </div>
+
+            <div class="flex flex-col gap-2">
+                <button type="button" id="rekberModalConfirmWaBtn" class="w-full bg-wa-600 hover:bg-wa-500 text-white font-bold py-3 px-4 rounded-xl text-sm shadow-md">
+                    Kirim Bukti Pembayaran ke Admin WA
+                </button>
+                <button type="button" onclick="closeRekberModal()" class="w-full py-2 text-xs font-bold text-slate-500 hover:text-slate-800">
+                    Tutup
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- JAVASCRIPT APPLICATION LOGIC               -->
+    <!-- ========================================== -->
+    <script>
+        // ==========================================
+        // 1. KONFIGURASI KONSTAN & STATE GLOBAL
+        // ==========================================
+        const ADMIN_WA_NUMBER = "6282119400100";
+        const ADMIN_PIN = "Iwan6464";
+        const LOCK_FEE_AMOUNT = 5000;
+        const STORAGE_KEY = "subang_gadget_units_v5";
+        const TX_STORAGE_KEY = "subang_gadget_tx_v5";
+        const QRIS_STORAGE_KEY = "subang_gadget_qris_img_v5";
+        const BRAND_LOGO_STORAGE_KEY = "subang_gadget_brand_logo_v1";
+
+        let isAdminAuthenticated = false;
+        let selectedBrand = "ALL";
+        let uploadedPhotoDataUrl = null;
+        let uploadedTxPhotoDataUrl = null;
+        let selectedTxStar = 5;
+        let activeQrisUnitId = null;
+        let activeQrisMode = "LOCK"; // 'LOCK' (Rp5.000) atau 'FULL' (Rekber Lunas)
+
+        // ==========================================
+        // 1B. LOGO RESMI SUBANG GADGET (SVG VEKTOR + KUSTOM)
+        // ==========================================
+        function getSubangGadgetLogoSvg() {
+            return `
+                <svg viewBox="0 0 160 160" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Subang Gadget">
+                    <!-- Perisai Sisi Kiri Biru Tua (#1E3A8A) -->
+                    <path d="M80 28 L26 42 V80 C26 116 80 144 80 144 V28 Z" fill="#1E3A8A"/>
+                    <!-- Perisai Sisi Kanan Hijau Zamrud (#10B981) -->
+                    <path d="M80 28 L134 42 V80 C134 116 80 144 80 144 V28 Z" fill="#10B981"/>
+                    <!-- Garis Aksen Dalam Perisai Putih -->
+                    <path d="M80 36 L34 48 V80 C34 110 80 135 80 135" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M80 36 L126 48 V80 C126 110 80 135 80 135" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                    <!-- Tombol Samping Smartphone -->
+                    <rect x="47" y="42" width="3" height="10" rx="1.5" fill="#0F294A"/>
+                    <rect x="47" y="56" width="3" height="14" rx="1.5" fill="#0F294A"/>
+                    <rect x="110" y="50" width="3" height="16" rx="1.5" fill="#0F294A"/>
+
+                    <!-- Bingkai Smartphone Modern (#0F294A) -->
+                    <rect x="50" y="20" width="60" height="104" rx="12" fill="#FFFFFF" stroke="#0F294A" stroke-width="5.5"/>
+                    <!-- Notch & Speaker Atas -->
+                    <path d="M67 22 H93 L90 27.5 C89.3 28.6 88.2 29.2 87 29.2 H73 C71.8 29.2 70.7 28.6 70 27.5 L67 22 Z" fill="#0F294A"/>
+                    <rect x="75" y="24.2" width="8" height="2.2" rx="1.1" fill="#FFFFFF"/>
+                    <circle cx="86.5" cy="25.3" r="1.3" fill="#FFFFFF"/>
+
+                    <!-- Lengan Kiri Biru Tua (#1E3A8A) & Kanan Hijau Zamrud (#10B981) -->
+                    <path d="M27 65 L56 77 L50 93 L27 83 Z" fill="#1E3A8A"/>
+                    <path d="M133 65 L104 77 L110 93 L133 83 Z" fill="#10B981"/>
+
+                    <!-- Telapak & Jabat Tangan Erat di Tengah -->
+                    <!-- Tangan Kiri Biru Gelap (#0F294A) -->
+                    <path d="M53 76 C60 72 68 72 75 76 L94 88 C97 90 97 94 94 96 C91 98 87 98 84 96 L81 94 L87 99 C90 101 89 105 86 107 C83 108 79 107 76 105 L73 102 L78 106 C80 108 79 112 76 113 C73 114 70 113 67 110 L50 95 L53 76 Z" fill="#0F294A" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+                    <!-- Tangan Kanan Hijau Zamrud (#10B981) -->
+                    <path d="M107 76 C99 72 89 72 81 76 L71 83 C68 85 68 89 71 91 C74 93 78 92 81 90 L86 86 L102 97 L107 76 Z" fill="#10B981" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+                    <!-- Detail 4 Jari Hijau Menggenggam di Bawah -->
+                    <rect x="53" y="95" width="6.5" height="12" rx="3.2" transform="rotate(34 53 95)" fill="#10B981" stroke="#FFFFFF" stroke-width="1.3"/>
+                    <rect x="59" y="99" width="6.5" height="13" rx="3.2" transform="rotate(34 59 99)" fill="#10B981" stroke="#FFFFFF" stroke-width="1.3"/>
+                    <rect x="65" y="103" width="6.5" height="12.5" rx="3.2" transform="rotate(34 65 103)" fill="#10B981" stroke="#FFFFFF" stroke-width="1.3"/>
+                    <rect x="71" y="107" width="6" height="11" rx="3" transform="rotate(34 71 107)" fill="#10B981" stroke="#FFFFFF" stroke-width="1.3"/>
+                </svg>
+            `;
+        }
+
+        function renderBrandLogos() {
+            let customLogo = null;
+            try {
+                customLogo = localStorage.getItem(BRAND_LOGO_STORAGE_KEY);
+            } catch (e) {}
+
+            const logoHtml = customLogo
+                ? `<img src="${customLogo}" alt="Logo Subang Gadget" class="w-full h-full object-contain rounded-xl">`
+                : getSubangGadgetLogoSvg();
+
+            ["navbarLogoBox", "heroLogoBox", "footerLogoBox", "qrisCardLogoBox", "adminLogoPreviewBox"].forEach(boxId => {
+                const el = document.getElementById(boxId);
+                if (el) el.innerHTML = logoHtml;
+            });
+        }
+
+        function handleBrandLogoUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement("canvas");
+                    const maxDim = 420;
+                    const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+                    canvas.width = Math.round(img.width * scale);
+                    canvas.height = Math.round(img.height * scale);
+                    const ctx = canvas.getContext("2d");
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    const compressed = canvas.toDataURL("image/jpeg", 0.88);
+                    try {
+                        localStorage.setItem(BRAND_LOGO_STORAGE_KEY, compressed);
+                    } catch (err) {}
+                    renderBrandLogos();
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function resetCustomBrandLogo() {
+            try {
+                localStorage.removeItem(BRAND_LOGO_STORAGE_KEY);
+            } catch (e) {}
+            const input = document.getElementById("brandLogoUploadInput");
+            if (input) input.value = "";
+            renderBrandLogos();
+        }
+
+        // ==========================================
+        // 2. KALKULATOR KOMISI ADMIN FLAT BERTINGKAT
+        // ==========================================
+        function calculateAdminCommission(price) {
+            const val = Number(price || 0);
+            if (val < 1000000) return 15000;
+            if (val <= 3000000) return 20000;
+            return 50000; // Komisi maksimal Rp50.000 untuk harga di atas Rp3.000.000
+        }
+
+        function getCommissionTierLabel(price) {
+            const val = Number(price || 0);
+            if (val < 1000000) return "Tier < Rp1jt";
+            if (val <= 3000000) return "Tier Rp1jt–3jt";
+            return "Tier > Rp3jt (Maks)";
+        }
+
+        // Data Awal 8 Unit HP Realistis Wilayah Kabupaten Subang
+        const DEFAULT_PRODUCTS = [
+            {
+                id: "SBG-101",
+                brand: "Apple",
+                model: "iPhone 13 128GB Midnight",
+                condition: "Bekas Mulus",
+                price: 7650000,
+                location: "Subang Kota",
+                addressDetail: "Jl. Otto Iskandardinata (Depan Alun-Alun Subang)",
+                ownerName: "Rizky Pratama",
+                ownerPhone: "081322445511",
+                description: "Ex iBox resmi (PA/A), Battery Health 89%, True Tone & Face ID aktif normal, fullset dus + kabel original.",
+                status: "Tersedia",
+                photo: null
+            },
+            {
+                id: "SBG-102",
+                brand: "Samsung",
+                model: "Samsung Galaxy A55 5G 8/256GB",
+                condition: "Baru",
+                price: 5450000,
+                location: "Pagaden",
+                addressDetail: "Perum Pagaden Permai Blok C, dekat Pasar Pagaden",
+                ownerName: "Hendra Wijaya",
+                ownerPhone: "085294881122",
+                description: "Barang baru segel dus (BNIB), garansi resmi SEIN 1 tahun, warna Awesome Iceblue.",
+                status: "Tersedia",
+                photo: null
+            },
+            {
+                id: "SBG-103",
+                brand: "Xiaomi",
+                model: "Redmi Note 13 Pro 5G 8/256GB",
+                condition: "Bekas Mulus",
+                price: 2850000,
+                location: "Pamanukan",
+                addressDetail: "Jl. Eyang Tirtapraja, dekat Tugu Pamanukan",
+                ownerName: "Asep Saepuloh",
+                ownerPhone: "082117665544",
+                description: "Pemakaian 3 bulan, kamera 200MP OIS jernih, charger turbo 67W original lengkap dengan nota.",
+                status: "Tersedia",
+                photo: null
+            },
+            {
+                id: "SBG-104",
+                brand: "OPPO",
+                model: "OPPO Reno 11 5G 8/256GB",
+                condition: "Bekas Mulus",
+                price: 4100000,
+                location: "Kalijati",
+                addressDetail: "Jl. Raya Kalijati Timur, dekat Lanud Suryadarma",
+                ownerName: "Siti Nurhaliza",
+                ownerPhone: "081909887766",
+                description: "Warna Wave Green mulus 99% tanpa lecet, lengkap dusbook + SuperVOOC 67W, siap COD Kalijati.",
+                status: "Tersedia",
+                photo: null
+            },
+            {
+                id: "SBG-105",
+                brand: "Vivo",
+                model: "Vivo V30 5G 8/256GB",
+                condition: "Bekas Mulus",
+                price: 4350000,
+                location: "Ciasem",
+                addressDetail: "Ciasem Girang, dekat Pertigaan Ciasem Pantura",
+                ownerName: "Dedi Kurniawan",
+                ownerPhone: "087823456789",
+                description: "Layar lengkung AMOLED 120Hz mulus, Aura Light Portrait normal, fullset ori bawaan pabrik.",
+                status: "Tersedia",
+                photo: null
+            },
+            {
+                id: "SBG-106",
+                brand: "Realme",
+                model: "Realme C53 NFC 6/128GB",
+                condition: "Bekas Mulus",
+                price: 950000,
+                location: "Purwadadi",
+                addressDetail: "Pasar Purwadadi, Kec. Purwadadi Kab. Subang",
+                ownerName: "Fajar Sidik",
+                ownerPhone: "081220334455",
+                description: "Unit mulus terawat, NFC aktif, baterai awet 5000mAh, lengkap dus + charger bawaan.",
+                status: "Tersedia",
+                photo: null
+            },
+            {
+                id: "SBG-107",
+                brand: "Apple",
+                model: "iPhone 11 128GB White",
+                condition: "Bekas Pemakaian",
+                price: 4650000,
+                location: "Jalancagak",
+                addressDetail: "Jl. Raya Jalancagak, depan Masjid Agung Jalancagak",
+                ownerName: "Neng Rina Marlina",
+                ownerPhone: "085798761234",
+                description: "Ex inter sinyal aman permanen, BH 84%, kamera jernih, kelengkapan unit + kabel data + softcase.",
+                status: "Tersedia",
+                photo: null
+            },
+            {
+                id: "SBG-108",
+                brand: "Samsung",
+                model: "Samsung Galaxy A15 8/128GB",
+                condition: "Bekas Mulus",
+                price: 1950000,
+                location: "Dawuan",
+                addressDetail: "Jl. Raya Dawuan Kidul, dekat Pertigaan Dawuan",
+                ownerName: "Cecep Supriatna",
+                ownerPhone: "082214556677",
+                description: "Layar Super AMOLED cerah, resmi SEIN, mulus terawat, dus + kabel Type-C original.",
+                status: "Tersedia",
+                photo: null
+            }
+        ];
+
+        // Data Awal 5 Bukti Transaksi Sukses
+        const DEFAULT_TRANSACTIONS = [
+            {
+                id: "TRX-201",
+                unitId: "SBG-101",
+                sellerName: "Rizky Pratama",
+                hpModel: "iPhone 12 Pro 128GB Pacific Blue",
+                location: "Subang Kota",
+                amount: 6850000,
+                method: "Rekber QRIS + COD",
+                buyerName: "Kang Dani (Subang Kota)",
+                rating: 5,
+                review: "Kunci unit Rp5.000 via QRIS langsung memotong harga pas COD di Alun-Alun Subang. Unit mulus banget, admin amanah!",
+                date: "10 Des 2026",
+                photo: null
+            },
+            {
+                id: "TRX-202",
+                unitId: "SBG-101",
+                sellerName: "Rizky Pratama",
+                hpModel: "iPhone XR 64GB Black",
+                location: "Subang Kota",
+                amount: 3400000,
+                method: "COD via Admin",
+                buyerName: "Teh Nia (Cibogo)",
+                rating: 5,
+                review: "Penjual ramah dan jujur soal kondisi unit. Transaksi satu pintu lewat WA Admin bikin tenang tanpa takut penipuan.",
+                date: "04 Des 2026",
+                photo: null
+            },
+            {
+                id: "TRX-203",
+                unitId: "SBG-102",
+                sellerName: "Hendra Wijaya",
+                hpModel: "Samsung Galaxy A54 5G 8/256GB",
+                location: "Pagaden",
+                amount: 4600000,
+                method: "Rekber QRIS",
+                buyerName: "Pak Wahyu (Pagaden)",
+                rating: 5,
+                review: "Barang segel resmi SEIN sesuai janji. Bayar via QRIS Jasa Suruh Indonesia langsung diproses cepat oleh Admin.",
+                date: "08 Des 2026",
+                photo: null
+            },
+            {
+                id: "TRX-204",
+                unitId: "SBG-102",
+                sellerName: "Hendra Wijaya",
+                hpModel: "Samsung Galaxy M34 5G",
+                location: "Pagaden",
+                amount: 3150000,
+                method: "Rekber QRIS + COD",
+                buyerName: "Agus S. (Cipunagara)",
+                rating: 4.8,
+                review: "Fast respon lewat Admin, ketemuan di dekat Pasar Pagaden langsung cek unit dan cairkan dana rekber.",
+                date: "01 Des 2026",
+                photo: null
+            },
+            {
+                id: "TRX-205",
+                unitId: "SBG-103",
+                sellerName: "Asep Saepuloh",
+                hpModel: "POCO X6 Pro 5G 12/512GB",
+                location: "Pamanukan",
+                amount: 4450000,
+                method: "COD via Admin",
+                buyerName: "Rendi (Pamanukan)",
+                rating: 4.7,
+                review: "Unit ngebut mulus, kelengkapan fullset ori. Mantap Subang Gadget!",
+                date: "06 Des 2026",
+                photo: null
+            }
+        ];
+
+        // ==========================================
+        // 3. PENYIMPANAN AMAN (LOCALSTORAGE + FALLBACK)
+        // ==========================================
+        let memoryProducts = [];
+        let memoryTransactions = [];
+
+        function loadProducts() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (Array.isArray(parsed) && parsed.length > 0) {
+                        memoryProducts = parsed;
+                        return memoryProducts;
+                    }
+                }
+            } catch (e) {}
+            memoryProducts = JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+            saveProducts(memoryProducts);
+            return memoryProducts;
+        }
+
+        function saveProducts(list) {
+            memoryProducts = list;
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+            } catch (e) {}
+        }
+
+        function loadTransactions() {
+            try {
+                const raw = localStorage.getItem(TX_STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (Array.isArray(parsed) && parsed.length > 0) {
+                        memoryTransactions = parsed;
+                        return memoryTransactions;
+                    }
+                }
+            } catch (e) {}
+            memoryTransactions = JSON.parse(JSON.stringify(DEFAULT_TRANSACTIONS));
+            saveTransactions(memoryTransactions);
+            return memoryTransactions;
+        }
+
+        function saveTransactions(list) {
+            memoryTransactions = list;
+            try {
+                localStorage.setItem(TX_STORAGE_KEY, JSON.stringify(list));
+            } catch (e) {}
+        }
+
+        let productsData = loadProducts();
+        let transactionsData = loadTransactions();
+
+        // ==========================================
+        // 4. SISTEM REKOMENDASI & RATING BINTANG PENJUAL
+        // ==========================================
+        function getSellerReputation(ownerName) {
+            const normalized = String(ownerName || "").trim().toLowerCase();
+            const matchingTx = transactionsData.filter(
+                tx => String(tx.sellerName || "").trim().toLowerCase() === normalized
+            );
+
+            const count = matchingTx.length;
+            if (count === 0) {
+                return {
+                    avgRating: 0,
+                    txCount: 0,
+                    tier: "NEW",
+                    badgeText: "Penjual Baru • Aman via Rekber",
+                    badgeClass: "bg-slate-100 text-slate-600 border-slate-200"
+                };
+            }
+
+            const sum = matchingTx.reduce((acc, tx) => acc + Number(tx.rating || 5), 0);
+            const avg = Number((sum / count).toFixed(1));
+
+            if (avg >= 4.8 && count >= 2) {
+                return {
+                    avgRating: avg,
+                    txCount: count,
+                    tier: "SUPER",
+                    badgeText: `★ ${avg.toFixed(1)} • Sangat Direkomendasikan`,
+                    badgeClass: "bg-amber-50 text-amber-800 border-amber-300"
+                };
+            }
+
+            if (avg >= 4.5) {
+                return {
+                    avgRating: avg,
+                    txCount: count,
+                    tier: "TRUSTED",
+                    badgeText: `★ ${avg.toFixed(1)} • Penjual Terpercaya`,
+                    badgeClass: "bg-emerald-50 text-emerald-800 border-emerald-200"
+                };
+            }
+
+            return {
+                avgRating: avg,
+                txCount: count,
+                tier: "VERIFIED",
+                badgeText: `★ ${avg.toFixed(1)} • Terverifikasi`,
+                badgeClass: "bg-blue-50 text-blue-800 border-blue-200"
+            };
+        }
+
+        // ==========================================
+        // 5. HELPER FORMATTER, SVG ILUSTRASI & QRIS
+        // ==========================================
+        function formatRupiah(num) {
+            return "Rp " + Number(num || 0).toLocaleString("id-ID");
+        }
+
+        function getInitials(fullName) {
+            if (!fullName) return "Penjual Subang";
+            const parts = fullName.trim().split(/\s+/);
+            return parts.map(p => p[0].toUpperCase() + "***").join(" ");
+        }
+
+        function sanitizeWaPhone(phone) {
+            let digits = String(phone || "").replace(/\D/g, "");
+            if (digits.startsWith("0")) digits = "62" + digits.slice(1);
+            if (!digits.startsWith("62")) digits = "62" + digits;
+            return digits;
+        }
+
+        function openWhatsAppUrl(waNumber, message) {
+            const url = `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+            window.open(url, "_blank", "noopener,noreferrer");
+        }
+
+        function contactGeneralAdmin() {
+            const msg = "Halo Admin Subang Gadget (0821-1940-0100),\nSaya ingin cek stok HP / tanya alur Kunci Unit Rp5.000 & Rekber di wilayah Subang.";
+            openWhatsAppUrl(ADMIN_WA_NUMBER, msg);
+        }
+
+        function getPhoneIllustrationSvg(brand, model) {
+            const palette = {
+                Apple: { bg1: "#1e293b", bg2: "#0f172a", accent: "#38bdf8" },
+                Samsung: { bg1: "#1d4ed8", bg2: "#1e3a8a", accent: "#93c5fd" },
+                Xiaomi: { bg1: "#ea580c", bg2: "#9a3412", accent: "#fdba74" },
+                OPPO: { bg1: "#059669", bg2: "#065f46", accent: "#6ee7b7" },
+                Vivo: { bg1: "#2563eb", bg2: "#1e40af", accent: "#bfdbfe" },
+                Realme: { bg1: "#d97706", bg2: "#92400e", accent: "#fde68a" }
+            };
+            const c = palette[brand] || { bg1: "#334155", bg2: "#0f172a", accent: "#94a3b8" };
+            const safeBrand = String(brand || "Smartphone").replace(/[<>&]/g, "");
+            const safeModel = String(model || "").slice(0, 22).replace(/[<>&]/g, "");
+
+            return `
+                <svg viewBox="0 0 320 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="g_${safeBrand}_${safeModel.length}" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="${c.bg1}"/>
+                            <stop offset="100%" stop-color="${c.bg2}"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="320" height="220" fill="url(#g_${safeBrand}_${safeModel.length})"/>
+                    <circle cx="275" cy="40" r="65" fill="${c.accent}" fill-opacity="0.12"/>
+                    <circle cx="45" cy="190" r="55" fill="#ffffff" fill-opacity="0.06"/>
+                    <rect x="116" y="22" width="88" height="176" rx="16" fill="#090d16" stroke="${c.accent}" stroke-width="2.5"/>
+                    <rect x="122" y="30" width="76" height="160" rx="11" fill="#131c31"/>
+                    <rect x="147" y="35" width="26" height="6" rx="3" fill="#090d16"/>
+                    <circle cx="160" cy="96" r="24" fill="${c.accent}" fill-opacity="0.18"/>
+                    <text x="160" y="100" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="800">${safeBrand.toUpperCase()}</text>
+                    <text x="160" y="156" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="7.5" font-weight="600">${safeModel}</text>
+                </svg>
+            `;
+        }
+
+        function getTransactionProofSvg(tx) {
+            const safeHp = String(tx.hpModel || "").slice(0, 24).replace(/[<>&]/g, "");
+            const safeLoc = String(tx.location || "Subang").replace(/[<>&]/g, "");
+            const safeMethod = String(tx.method || "Rekber QRIS").replace(/[<>&]/g, "");
+            return `
+                <svg viewBox="0 0 320 200" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="txGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#065f46"/>
+                            <stop offset="100%" stop-color="#0f172a"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="320" height="200" fill="url(#txGrad)"/>
+                    <circle cx="280" cy="30" r="60" fill="#34d399" fill-opacity="0.12"/>
+                    <rect x="52" y="20" width="216" height="160" rx="14" fill="#ffffff" fill-opacity="0.96"/>
+                    <circle cx="160" cy="54" r="18" fill="#10b981"/>
+                    <path d="M152 54l5 5 11-11" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="160" y="88" text-anchor="middle" fill="#065f46" font-family="sans-serif" font-size="11" font-weight="800">TRANSAKSI SUKSES TERVERIFIKASI</text>
+                    <text x="160" y="108" text-anchor="middle" fill="#0f172a" font-family="sans-serif" font-size="10.5" font-weight="700">${safeHp}</text>
+                    <text x="160" y="126" text-anchor="middle" fill="#475569" font-family="sans-serif" font-size="9" font-weight="600">${safeMethod} • Kec. ${safeLoc}</text>
+                    <rect x="85" y="140" width="150" height="22" rx="6" fill="#ecfdf5"/>
+                    <text x="160" y="154" text-anchor="middle" fill="#047857" font-family="monospace" font-size="9" font-weight="800">ADMIN SUBANG GADGET</text>
+                </svg>
+            `;
+        }
+
+        function generateQrisMatrixSvg() {
+            const size = 29;
+            const grid = Array.from({ length: size }, () => Array(size).fill(0));
+            const reserved = Array.from({ length: size }, () => Array(size).fill(false));
+
+            function placeFinder(r0, c0) {
+                for (let r = -1; r <= 7; r++) {
+                    for (let c = -1; c <= 7; c++) {
+                        const rr = r0 + r, cc = c0 + c;
+                        if (rr < 0 || rr >= size || cc < 0 || cc >= size) continue;
+                        reserved[rr][cc] = true;
+                        const outer = r === 0 || r === 6 || c === 0 || c === 6;
+                        const inner = r >= 2 && r <= 4 && c >= 2 && c <= 4;
+                        grid[rr][cc] = (outer || inner) ? 1 : 0;
+                    }
+                }
+            }
+
+            placeFinder(0, 0);
+            placeFinder(0, size - 7);
+            placeFinder(size - 7, 0);
+
+            for (let r = 18; r <= 22; r++) {
+                for (let c = 18; c <= 22; c++) {
+                    reserved[r][c] = true;
+                    const edge = r === 18 || r === 22 || c === 18 || c === 22;
+                    const center = r === 20 && c === 20;
+                    grid[r][c] = (edge || center) ? 1 : 0;
+                }
+            }
+
+            for (let i = 8; i < size - 8; i++) {
+                reserved[6][i] = true;
+                reserved[i][6] = true;
+                grid[6][i] = i % 2 === 0 ? 1 : 0;
+                grid[i][6] = i % 2 === 0 ? 1 : 0;
+            }
+
+            const seedText = "ID1026589658958|JASA SURUH INDONESIA|A01|93600915|1.0.07.11.26";
+            let h = 2166136261;
+            for (let i = 0; i < seedText.length; i++) {
+                h ^= seedText.charCodeAt(i);
+                h = Math.imul(h, 16777619);
+            }
+
+            let rects = "";
+            for (let r = 0; r < size; r++) {
+                for (let c = 0; c < size; c++) {
+                    if (!reserved[r][c]) {
+                        const idx = r * size + c;
+                        const code = seedText.charCodeAt(idx % seedText.length);
+                        const val = ((h >>> ((idx + r) % 24)) ^ (code * (r + 5) + c * 11)) >>> 0;
+                        grid[r][c] = val % 2 === 0 ? 1 : 0;
+                    }
+                    if (grid[r][c] === 1) {
+                        rects += `<rect x="${c + 2}" y="${r + 2}" width="1" height="1" fill="#0f172a"/>`;
+                    }
+                }
+            }
+
+            const vb = size + 4;
+            return `<svg viewBox="0 0 ${vb} ${vb}" class="w-full h-full" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
+                <rect width="${vb}" height="${vb}" fill="#ffffff"/>
+                ${rects}
+            </svg>`;
+        }
+
+        function renderQrisVisuals() {
+            let customImg = null;
+            try {
+                customImg = localStorage.getItem(QRIS_STORAGE_KEY);
+            } catch (e) {}
+
+            const contentHtml = customImg
+                ? `<img src="${customImg}" alt="QRIS Jasa Suruh Indonesia" class="w-full h-full object-contain rounded-lg">`
+                : generateQrisMatrixSvg();
+
+            const mainBox = document.getElementById("mainQrisVisualBox");
+            const modalBox = document.getElementById("modalQrisVisualBox");
+            if (mainBox) mainBox.innerHTML = contentHtml;
+            if (modalBox) modalBox.innerHTML = contentHtml;
+        }
+
+        function handleQrisUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement("canvas");
+                    const maxDim = 650;
+                    const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+                    canvas.width = Math.round(img.width * scale);
+                    canvas.height = Math.round(img.height * scale);
+                    const ctx = canvas.getContext("2d");
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    const compressed = canvas.toDataURL("image/jpeg", 0.88);
+                    try {
+                        localStorage.setItem(QRIS_STORAGE_KEY, compressed);
+                    } catch (err) {}
+                    renderQrisVisuals();
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function resetQrisToDefault() {
+            try {
+                localStorage.removeItem(QRIS_STORAGE_KEY);
+            } catch (e) {}
+            const input = document.getElementById("qrisUploadInput");
+            if (input) input.value = "";
+            renderQrisVisuals();
+        }
+
+        // ==========================================
+        // 6. RENDER KATALOG PUBLIK & TOMBOL KUNCI UNIT Rp5rb
+        // ==========================================
+        function renderCatalog() {
+            const query = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+            const cond = document.getElementById("conditionFilter").value;
+            const loc = document.getElementById("locationFilter").value;
+            const sortBy = document.getElementById("sortFilter").value;
+
+            let filtered = productsData.filter(item => {
+                const matchBrand = selectedBrand === "ALL" || item.brand.toLowerCase() === selectedBrand.toLowerCase();
+                const matchCond = cond === "ALL" || item.condition === cond;
+                const matchLoc = loc === "ALL" || item.location === loc;
+                const matchQuery = !query ||
+                    item.model.toLowerCase().includes(query) ||
+                    item.id.toLowerCase().includes(query) ||
+                    item.brand.toLowerCase().includes(query) ||
+                    item.location.toLowerCase().includes(query) ||
+                    item.ownerName.toLowerCase().includes(query);
+                return matchBrand && matchCond && matchLoc && matchQuery;
+            });
+
+            if (sortBy === "TOP_RATED") {
+                filtered.sort((a, b) => {
+                    const repA = getSellerReputation(a.ownerName);
+                    const repB = getSellerReputation(b.ownerName);
+                    if (repB.avgRating !== repA.avgRating) return repB.avgRating - repA.avgRating;
+                    return repB.txCount - repA.txCount;
+                });
+            } else if (sortBy === "PRICE_ASC") {
+                filtered.sort((a, b) => a.price - b.price);
+            } else if (sortBy === "PRICE_DESC") {
+                filtered.sort((a, b) => b.price - a.price);
+            }
+
+            const grid = document.getElementById("productGrid");
+            const emptyState = document.getElementById("emptyCatalogState");
+            const countEl = document.getElementById("resultCount");
+
+            const availableCount = filtered.filter(i => i.status === "Tersedia").length;
+            countEl.textContent = availableCount;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = "";
+                emptyState.classList.remove("hidden");
+                return;
+            }
+
+            emptyState.classList.add("hidden");
+            grid.innerHTML = filtered.map(item => {
+                const isSold = item.status === "Terjual";
+                const isHeld = item.status === "Dikunci / Hold";
+                const isUnavailable = isSold || isHeld;
+                const rep = getSellerReputation(item.ownerName);
+                const condBadge = item.condition === "Baru"
+                    ? "bg-emerald-500 text-slate-950"
+                    : "bg-slate-900/85 text-white";
+
+                const mediaHtml = item.photo
+                    ? `<img src="${item.photo}" alt="${item.model}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">`
+                    : getPhoneIllustrationSvg(item.brand, item.model);
+
+                return `
+                    <article class="group bg-white rounded-3xl border ${rep.tier === 'SUPER' ? 'border-amber-300 ring-1 ring-amber-200/70' : 'border-slate-200'} overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col ${isSold ? 'opacity-75' : ''}">
+                        <div onclick="openProductDetail('${item.id}')" class="relative h-48 bg-slate-100 overflow-hidden cursor-pointer">
+                            ${mediaHtml}
+                            <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                                <span class="font-mono text-[11px] font-extrabold bg-white/95 text-slate-900 px-2.5 py-1 rounded-lg shadow-sm">
+                                    ${item.id}
+                                </span>
+                                <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg shadow-sm ${condBadge}">
+                                    ${item.condition}
+                                </span>
+                            </div>
+                            ${rep.tier === "SUPER" ? `
+                                <div class="absolute bottom-2.5 left-3">
+                                    <span class="inline-flex items-center gap-1 bg-amber-400 text-slate-950 text-[10px] font-black px-2.5 py-1 rounded-full shadow">
+                                        ★ TOP SELLER SUBANG
+                                    </span>
+                                </div>
+                            ` : ""}
+                            ${isSold ? `
+                                <div class="absolute inset-0 bg-slate-950/65 flex items-center justify-center">
+                                    <span class="bg-rose-600 text-white font-black tracking-wider uppercase text-xs px-4 py-1.5 rounded-full rotate-[-6deg] shadow-lg">
+                                        TERJUAL
+                                    </span>
+                                </div>
+                            ` : ""}
+                            ${isHeld ? `
+                                <div class="absolute inset-0 bg-amber-950/65 flex items-center justify-center">
+                                    <span class="bg-amber-400 text-slate-950 font-black tracking-wider uppercase text-xs px-4 py-1.5 rounded-full shadow-lg">
+                                        🔒 DIKUNCI PEMBELI
+                                    </span>
+                                </div>
+                            ` : ""}
+                        </div>
+
+                        <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-3.5">
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between text-xs text-slate-500 font-semibold">
+                                    <span>${item.brand}</span>
+                                    <span class="inline-flex items-center gap-1 text-brand-700 bg-brand-50 px-2 py-0.5 rounded-md">
+                                        📍 ${item.location}
+                                    </span>
+                                </div>
+                                <h3 onclick="openProductDetail('${item.id}')" class="text-base font-extrabold text-slate-900 line-clamp-2 cursor-pointer hover:text-brand-600 transition-colors">
+                                    ${item.model}
+                                </h3>
+                                <p class="text-lg font-extrabold text-brand-700">
+                                    ${formatRupiah(item.price)}
+                                </p>
+
+                                <div class="pt-0.5">
+                                    <span class="inline-flex items-center gap-1 text-[11px] font-extrabold px-2.5 py-1 rounded-lg border ${rep.badgeClass}">
+                                        ${rep.badgeText}
+                                    </span>
+                                </div>
+
+                                <p class="text-xs text-slate-500 line-clamp-2 leading-relaxed">
+                                    ${item.description}
+                                </p>
+                            </div>
+
+                            <div class="pt-3 border-t border-slate-100 space-y-2">
+                                <div class="flex items-center justify-between text-[11px] text-slate-500">
+                                    <span>Pemilik: <strong class="text-slate-700">${getInitials(item.ownerName)}</strong></span>
+                                    <button type="button" onclick="openProductDetail('${item.id}')" class="font-bold text-brand-600 hover:underline">
+                                        Detail & Rincian →
+                                    </button>
+                                </div>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <button type="button" onclick="buyViaAdmin('${item.id}')" ${isUnavailable ? "disabled" : ""}
+                                        class="${isUnavailable ? 'bg-slate-200 cursor-not-allowed text-slate-500' : 'bg-wa-600 hover:bg-wa-500 text-white shadow-sm'} font-bold py-2.5 px-2.5 rounded-xl text-[11px] transition-all">
+                                        ${isSold ? "Terjual" : isHeld ? "Dikunci" : "Beli / Tanya Admin"}
+                                    </button>
+                                    <button type="button" onclick="openRekberModal('${item.id}', 'LOCK')" ${isUnavailable ? "disabled" : ""}
+                                        class="${isUnavailable ? 'bg-slate-200 cursor-not-allowed text-slate-400' : 'bg-amber-400 hover:bg-amber-300 text-slate-950 shadow-sm'} font-extrabold py-2.5 px-2.5 rounded-xl text-[11px] transition-all">
+                                        🔒 Kunci Rp5rb
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        function resetFilters() {
+            document.getElementById("searchInput").value = "";
+            document.getElementById("conditionFilter").value = "ALL";
+            document.getElementById("locationFilter").value = "ALL";
+            document.getElementById("sortFilter").value = "TOP_RATED";
+            selectedBrand = "ALL";
+            document.querySelectorAll(".brand-pill").forEach(btn => {
+                const isAll = btn.dataset.brand === "ALL";
+                btn.className = isAll
+                    ? "brand-pill active shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-brand-600 text-white transition-all"
+                    : "brand-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all";
+            });
+            renderCatalog();
+        }
+
+        // ==========================================
+        // 7. RENDER GALERI BUKTI TRANSAKSI SUKSES
+        // ==========================================
+        function renderTransactionGallery() {
+            const grid = document.getElementById("transactionGalleryGrid");
+            const countEl = document.getElementById("txTotalCount");
+            countEl.textContent = transactionsData.length;
+
+            grid.innerHTML = transactionsData.map(tx => {
+                const stars = "★".repeat(Math.round(tx.rating || 5)) + "☆".repeat(Math.max(0, 5 - Math.round(tx.rating || 5)));
+                const mediaHtml = tx.photo
+                    ? `<img src="${tx.photo}" alt="Bukti Transaksi ${tx.hpModel}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">`
+                    : getTransactionProofSvg(tx);
+
+                return `
+                    <article class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg transition-all flex flex-col">
+                        <div class="relative h-44 bg-slate-200 overflow-hidden">
+                            ${mediaHtml}
+                            <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                                <span class="bg-emerald-600 text-white text-[10px] font-extrabold px-2.5 py-1 rounded-full shadow">
+                                    ✓ SUKSES
+                                </span>
+                                <span class="bg-slate-900/85 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">
+                                    ${tx.date || "Terverifikasi"}
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between text-[11px] font-bold text-slate-500">
+                                    <span>📍 Kec. ${tx.location}</span>
+                                    <span class="text-brand-700">${tx.method}</span>
+                                </div>
+                                <h3 class="text-sm font-extrabold text-slate-900 line-clamp-1">${tx.hpModel}</h3>
+                                <div class="text-base font-extrabold text-emerald-700">${formatRupiah(tx.amount)}</div>
+
+                                <div class="bg-slate-50 border border-slate-200 rounded-xl p-2.5 space-y-1">
+                                    <div class="flex items-center justify-between text-xs">
+                                        <span class="text-slate-600">Penjual: <strong class="text-slate-900">${tx.sellerName}</strong></span>
+                                        <span class="text-amber-500 font-extrabold tracking-tight">${stars} (${Number(tx.rating).toFixed(1)})</span>
+                                    </div>
+                                    <p class="text-[11px] text-slate-600 italic leading-relaxed">
+                                        "${tx.review}"
+                                    </p>
+                                    <div class="text-[10px] font-semibold text-slate-400">
+                                        Pembeli: ${tx.buyerName}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        // ==========================================
+        // 8. MODAL UPLOAD BUKTI TRANSAKSI & RATING
+        // ==========================================
+        function openUploadTxModal(preselectUnitId = null) {
+            const select = document.getElementById("txUnitSelect");
+            select.innerHTML = `<option value="">-- Input Manual / Pilih dari Daftar Unit Katalog --</option>` +
+                productsData.map(u => `<option value="${u.id}">${u.id} — ${u.model} (Penjual: ${u.ownerName})</option>`).join("");
+
+            if (preselectUnitId) {
+                select.value = preselectUnitId;
+                handleTxUnitSelectChange();
+            }
+
+            setTxStarRating(5);
+            const modal = document.getElementById("uploadTxModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeUploadTxModal() {
+            const modal = document.getElementById("uploadTxModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            document.body.style.overflow = "";
+        }
+
+        function handleTxUnitSelectChange() {
+            const unitId = document.getElementById("txUnitSelect").value;
+            if (!unitId) return;
+            const unit = productsData.find(u => u.id === unitId);
+            if (!unit) return;
+            document.getElementById("txSellerName").value = unit.ownerName;
+            document.getElementById("txHpModel").value = unit.model;
+            document.getElementById("txLocation").value = unit.location;
+            document.getElementById("txAmount").value = unit.price;
+        }
+
+        function setTxStarRating(starVal) {
+            selectedTxStar = starVal;
+            const labels = {
+                1: "★ 1.0 (Kurang Puas)",
+                2: "★ 2.0 (Cukup)",
+                3: "★ 3.0 (Baik)",
+                4: "★ 4.0 (Puas)",
+                5: "★ 5.0 (Sangat Direkomendasikan)"
+            };
+            document.getElementById("txStarLabel").textContent = labels[starVal] || "★ 5.0";
+            document.querySelectorAll(".tx-star-btn").forEach(btn => {
+                const val = Number(btn.dataset.star);
+                btn.className = val <= starVal
+                    ? "tx-star-btn text-3xl text-amber-400 hover:scale-110 transition-transform"
+                    : "tx-star-btn text-3xl text-slate-300 hover:scale-110 transition-transform";
+            });
+        }
+
+        function handleTxPhotoUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement("canvas");
+                    const maxDim = 720;
+                    const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+                    canvas.width = Math.round(img.width * scale);
+                    canvas.height = Math.round(img.height * scale);
+                    const ctx = canvas.getContext("2d");
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    uploadedTxPhotoDataUrl = canvas.toDataURL("image/jpeg", 0.82);
+
+                    document.getElementById("txPhotoPreviewImg").src = uploadedTxPhotoDataUrl;
+                    document.getElementById("txPhotoPreviewContainer").classList.remove("hidden");
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function clearTxUploadedPhoto() {
+            uploadedTxPhotoDataUrl = null;
+            document.getElementById("txPhotoInput").value = "";
+            document.getElementById("txPhotoPreviewContainer").classList.add("hidden");
+        }
+
+        function handleTxSubmit(event) {
+            event.preventDefault();
+
+            const selectedUnitId = document.getElementById("txUnitSelect").value;
+            const todayStr = new Date().toLocaleDateString("id-ID", {
+                day: "2-digit",
+                month: "short",
+                year: "numeric"
+            });
+
+            const newTx = {
+                id: "TRX-" + (200 + transactionsData.length + 1),
+                unitId: selectedUnitId || "MANUAL",
+                sellerName: document.getElementById("txSellerName").value.trim(),
+                hpModel: document.getElementById("txHpModel").value.trim(),
+                location: document.getElementById("txLocation").value,
+                amount: Number(document.getElementById("txAmount").value),
+                method: document.getElementById("txMethod").value,
+                buyerName: document.getElementById("txBuyerName").value.trim(),
+                rating: selectedTxStar,
+                review: document.getElementById("txReview").value.trim(),
+                date: todayStr,
+                photo: uploadedTxPhotoDataUrl
+            };
+
+            transactionsData.unshift(newTx);
+            saveTransactions(transactionsData);
+
+            if (selectedUnitId) {
+                const idx = productsData.findIndex(u => u.id === selectedUnitId);
+                if (idx !== -1) {
+                    productsData[idx].status = "Terjual";
+                    saveProducts(productsData);
+                }
+            }
+
+            document.getElementById("uploadTxForm").reset();
+            clearTxUploadedPhoto();
+            closeUploadTxModal();
+
+            renderTransactionGallery();
+            renderCatalog();
+            if (isAdminAuthenticated) renderAdminDashboard();
+
+            const txSec = document.getElementById("transaksi-sukses");
+            if (txSec) txSec.scrollIntoView({ behavior: "smooth" });
+        }
+
+        // ==========================================
+        // 9. MODAL DETAIL UNIT & KALKULATOR TANDA JADI
+        // ==========================================
+        function openProductDetail(unitId) {
+            const item = productsData.find(p => p.id === unitId);
+            if (!item) return;
+
+            const isSold = item.status === "Terjual";
+            const isHeld = item.status === "Dikunci / Hold";
+            const isUnavailable = isSold || isHeld;
+            const commission = calculateAdminCommission(item.price);
+            const remainingAfterLock = Math.max(0, item.price - LOCK_FEE_AMOUNT);
+            const rep = getSellerReputation(item.ownerName);
+
+            const mediaHtml = item.photo
+                ? `<img src="${item.photo}" alt="${item.model}" class="w-full h-full object-cover">`
+                : getPhoneIllustrationSvg(item.brand, item.model);
+
+            const body = document.getElementById("productModalBody");
+            body.innerHTML = `
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                    <div class="md:col-span-5 space-y-3">
+                        <div class="h-56 md:h-64 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 relative">
+                            ${mediaHtml}
+                            <span class="absolute top-3 left-3 font-mono text-xs font-extrabold bg-white/95 text-slate-900 px-3 py-1 rounded-lg shadow">
+                                ${item.id}
+                            </span>
+                        </div>
+                        <div class="rounded-2xl border p-3.5 ${rep.badgeClass} space-y-1">
+                            <div class="text-[11px] font-extrabold uppercase tracking-wider">Reputasi Penjual</div>
+                            <div class="text-sm font-black">${rep.badgeText}</div>
+                            <div class="text-xs opacity-90">Riwayat Sukses: <strong>${rep.txCount}x transaksi</strong> via Admin Subang</div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-7 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2.5">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="text-xs font-bold bg-brand-50 text-brand-700 px-2.5 py-1 rounded-lg">${item.brand}</span>
+                                <span class="text-xs font-bold bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-lg">${item.condition}</span>
+                                <span class="text-xs font-bold bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">📍 Kec. ${item.location}</span>
+                            </div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">${item.model}</h3>
+                            <div class="text-2xl font-extrabold text-brand-700">${formatRupiah(item.price)}</div>
+
+                            <!-- Rincian Transaksi & Tanda Jadi Rp5.000 -->
+                            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 text-xs space-y-1.5 text-slate-600">
+                                <div class="flex justify-between">
+                                    <span>Status Unit:</span>
+                                    <strong class="${isSold ? 'text-rose-600' : isHeld ? 'text-amber-600' : 'text-emerald-600'}">${item.status}</strong>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Tanda Jadi / Kunci Unit (Potong Harga):</span>
+                                    <strong class="text-amber-700">${formatRupiah(LOCK_FEE_AMOUNT)}</strong>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Sisa Pelunasan Saat Deal (COD / Rekber):</span>
+                                    <strong class="text-emerald-700">${formatRupiah(remainingAfterLock)}</strong>
+                                </div>
+                                <div class="flex justify-between border-t border-slate-200 pt-1.5">
+                                    <span>Komisi Admin (${getCommissionTierLabel(item.price)}):</span>
+                                    <strong class="text-slate-800">${formatRupiah(commission)}</strong>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="text-xs font-bold text-slate-700 mb-1">Kelengkapan & Keterangan Unit:</div>
+                                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed bg-white border border-slate-100 rounded-xl p-3">
+                                    ${item.description}
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-100 space-y-2.5">
+                            <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs text-amber-950">
+                                <strong>Info Kunci Unit Rp5.000:</strong> Memotong harga saat deal, hangus jika pembeli batal sepihak, atau <strong>refund 100%</strong> jika penjual bermasalah / unit tidak sesuai.
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                <button type="button" onclick="buyViaAdmin('${item.id}')" ${isUnavailable ? "disabled" : ""}
+                                    class="${isUnavailable ? 'bg-slate-300 cursor-not-allowed text-slate-500' : 'bg-wa-600 hover:bg-wa-500 text-white shadow-md'} font-extrabold py-3 px-4 rounded-xl text-xs sm:text-sm transition-all">
+                                    ${isSold ? "Unit Terjual" : isHeld ? "Sedang Dikunci" : "1. Cek Stok Gratis (WA)"}
+                                </button>
+                                <button type="button" onclick="openRekberModal('${item.id}', 'LOCK')" ${isUnavailable ? "disabled" : ""}
+                                    class="${isUnavailable ? 'bg-slate-200 cursor-not-allowed text-slate-400' : 'bg-amber-400 hover:bg-amber-300 text-slate-950 shadow-md'} font-extrabold py-3 px-4 rounded-xl text-xs sm:text-sm transition-all">
+                                    2. Kunci Unit (QRIS Rp5rb)
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            const modal = document.getElementById("productModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeProductModal() {
+            const modal = document.getElementById("productModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            document.body.style.overflow = "";
+        }
+
+        function buyViaAdmin(unitId) {
+            const item = productsData.find(p => p.id === unitId);
+            if (!item || item.status !== "Tersedia") return;
+            const rep = getSellerReputation(item.ownerName);
+
+            const msg = `Halo Admin Subang Gadget (0821-1940-0100),\n` +
+                        `Saya ingin *Cek Ketersediaan Stok (Tahap 1)* untuk unit berikut:\n\n` +
+                        `• *Kode Unit:* ${item.id}\n` +
+                        `• *Tipe HP:* ${item.model}\n` +
+                        `• *Kondisi:* ${item.condition}\n` +
+                        `• *Harga:* ${formatRupiah(item.price)}\n` +
+                        `• *Lokasi Unit:* Kec. ${item.location}, Subang\n` +
+                        `• *Reputasi Penjual:* ${rep.badgeText}\n\n` +
+                        `Jika barang ready, saya siap lanjut bayar Tanda Jadi / Kunci Unit Rp5.000 via QRIS.`;
+            openWhatsAppUrl(ADMIN_WA_NUMBER, msg);
+        }
+
+        // ==========================================
+        // 10. FORM PASANG IKLAN HP OLEH PENJUAL
+        // ==========================================
+        function openSellModal() {
+            const modal = document.getElementById("sellModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeSellModal() {
+            const modal = document.getElementById("sellModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            document.body.style.overflow = "";
+        }
+
+        function updateSellCommissionPreview() {
+            const val = Number(document.getElementById("hpPrice").value || 0);
+            const preview = document.getElementById("sellCommissionPreview");
+            if (val >= 100000) {
+                const fee = calculateAdminCommission(val);
+                preview.textContent = `Estimasi Komisi Admin: ${formatRupiah(fee)} (${getCommissionTierLabel(val)})`;
+            } else {
+                preview.textContent = "Komisi Admin: Rp15.000 (<1jt) • Rp20.000 (1jt–3jt) • Maks Rp50.000 (>3jt)";
+            }
+        }
+
+        function handlePhotoUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement("canvas");
+                    const maxDim = 720;
+                    const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+                    canvas.width = Math.round(img.width * scale);
+                    canvas.height = Math.round(img.height * scale);
+                    const ctx = canvas.getContext("2d");
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    uploadedPhotoDataUrl = canvas.toDataURL("image/jpeg", 0.82);
+
+                    document.getElementById("photoPreviewImg").src = uploadedPhotoDataUrl;
+                    document.getElementById("photoPreviewContainer").classList.remove("hidden");
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function clearUploadedPhoto() {
+            uploadedPhotoDataUrl = null;
+            document.getElementById("hpPhotoInput").value = "";
+            document.getElementById("photoPreviewContainer").classList.add("hidden");
+        }
+
+        function generateNextUnitCode() {
+            let maxNum = 100;
+            productsData.forEach(item => {
+                const match = String(item.id).match(/SBG-(\d+)/i);
+                if (match) {
+                    const num = parseInt(match[1], 10);
+                    if (num > maxNum) maxNum = num;
+                }
+            });
+            return `SBG-${maxNum + 1}`;
+        }
+
+        function handleSellSubmit(event) {
+            event.preventDefault();
+
+            const newCode = generateNextUnitCode();
+            const newUnit = {
+                id: newCode,
+                brand: document.getElementById("hpBrand").value,
+                model: document.getElementById("hpModel").value.trim(),
+                condition: document.getElementById("hpCondition").value,
+                price: Number(document.getElementById("hpPrice").value),
+                location: document.getElementById("sellerLocation").value,
+                addressDetail: document.getElementById("sellerAddress").value.trim(),
+                ownerName: document.getElementById("sellerName").value.trim(),
+                ownerPhone: document.getElementById("sellerPhone").value.trim(),
+                description: document.getElementById("hpDesc").value.trim(),
+                status: "Tersedia",
+                photo: uploadedPhotoDataUrl
+            };
+
+            productsData.unshift(newUnit);
+            saveProducts(productsData);
+
+            document.getElementById("sellForm").reset();
+            updateSellCommissionPreview();
+            clearUploadedPhoto();
+            closeSellModal();
+            resetFilters();
+
+            if (isAdminAuthenticated) {
+                renderAdminDashboard();
+            }
+
+            const fee = calculateAdminCommission(newUnit.price);
+            document.getElementById("successPostMessage").innerHTML =
+                `Unit <strong>${newUnit.model}</strong> berhasil masuk ke katalog dengan Kode Unit <span class="font-mono font-extrabold bg-slate-100 px-2 py-0.5 rounded text-brand-700">${newUnit.id}</span> (Komisi Admin: <strong>${formatRupiah(fee)}</strong>).`;
+
+            document.getElementById("notifyAdminNewUnitBtn").onclick = function() {
+                const msg = `Halo Admin Subang Gadget,\nSaya baru saja menginput unit HP ke katalog:\n\n` +
+                            `• *Kode Unit:* ${newUnit.id}\n` +
+                            `• *Tipe HP:* ${newUnit.model} (${newUnit.condition})\n` +
+                            `• *Harga:* ${formatRupiah(newUnit.price)} (Komisi Admin: ${formatRupiah(fee)})\n` +
+                            `• *Pemilik:* ${newUnit.ownerName} (${newUnit.ownerPhone})\n` +
+                            `• *Lokasi COD:* Kec. ${newUnit.location} - ${newUnit.addressDetail}\n\n` +
+                            `Mohon dicatat untuk pantauan pembeli ya Min.`;
+                openWhatsAppUrl(ADMIN_WA_NUMBER, msg);
+            };
+
+            const sModal = document.getElementById("successPostModal");
+            sModal.classList.remove("hidden");
+            sModal.classList.add("flex");
+        }
+
+        function closeSuccessPostModal() {
+            const sModal = document.getElementById("successPostModal");
+            sModal.classList.add("hidden");
+            sModal.classList.remove("flex");
+        }
+
+        // ==========================================
+        // 11. MODAL QRIS (MODE TANDA JADI Rp5rb & REKBER LUNAS)
+        // ==========================================
+        function openRekberModal(unitId = null, mode = "LOCK") {
+            closeProductModal();
+            activeQrisUnitId = unitId;
+            activeQrisMode = mode;
+            renderQrisVisuals();
+            updateRekberModalContent();
+
+            const modal = document.getElementById("rekberModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        }
+
+        function setQrisPaymentMode(mode) {
+            activeQrisMode = mode;
+            updateRekberModalContent();
+        }
+
+        function updateRekberModalContent() {
+            const lockBtn = document.getElementById("qrisModeLockBtn");
+            const fullBtn = document.getElementById("qrisModeFullBtn");
+            const infoBox = document.getElementById("rekberModalUnitInfo");
+            const confirmBtn = document.getElementById("rekberModalConfirmWaBtn");
+
+            if (activeQrisMode === "LOCK") {
+                lockBtn.className = "py-2 px-3 rounded-xl text-xs font-extrabold bg-amber-400 text-slate-950 shadow-sm transition-all";
+                fullBtn.className = "py-2 px-3 rounded-xl text-xs font-bold text-slate-600 hover:text-slate-900 transition-all";
+                infoBox.className = "rounded-2xl p-3.5 text-xs space-y-1.5 border bg-amber-50 border-amber-200 text-amber-950";
+            } else {
+                fullBtn.className = "py-2 px-3 rounded-xl text-xs font-extrabold bg-brand-600 text-white shadow-sm transition-all";
+                lockBtn.className = "py-2 px-3 rounded-xl text-xs font-bold text-slate-600 hover:text-slate-900 transition-all";
+                infoBox.className = "rounded-2xl p-3.5 text-xs space-y-1.5 border bg-brand-50 border-brand-200 text-brand-950";
+            }
+
+            const item = activeQrisUnitId ? productsData.find(p => p.id === activeQrisUnitId) : null;
+
+            if (activeQrisMode === "LOCK") {
+                if (item) {
+                    const sisa = Math.max(0, item.price - LOCK_FEE_AMOUNT);
+                    infoBox.innerHTML = `
+                        <div class="flex justify-between"><span>Unit Dikunci:</span><strong>${item.model} (${item.id})</strong></div>
+                        <div class="flex justify-between"><span>Transfer QRIS Tanda Jadi:</span><strong class="text-rose-700 text-sm">${formatRupiah(LOCK_FEE_AMOUNT)}</strong></div>
+                        <div class="flex justify-between"><span>Sisa Bayar Saat Deal:</span><strong class="text-emerald-700">${formatRupiah(sisa)}</strong></div>
+                        <p class="text-[11px] pt-1 border-t border-amber-200/80">
+                            Memotong harga saat deal • Hangus jika pembeli batal sepihak • Refund 100% jika penjual bermasalah.
+                        </p>
+                    `;
+                    confirmBtn.onclick = function() {
+                        const msg = `Halo Admin Subang Gadget (0821-1940-0100),\n` +
+                                    `Saya sudah transfer *Tanda Jadi / Kunci Unit (Rp5.000)* via QRIS:\n\n` +
+                                    `• *Merchant:* Jasa Suruh Indonesia (NMID: ID1026589658958 / A01)\n` +
+                                    `• *Kode Unit:* ${item.id}\n` +
+                                    `• *Tipe HP:* ${item.model}\n` +
+                                    `• *Nominal Tanda Jadi:* Rp5.000 (Sisa pelunasan: ${formatRupiah(sisa)})\n\n` +
+                                    `Mohon unit dikunci (hold) dan minta video kondisi terbaru dari penjual. Berikut bukti transfernya.`;
+                        openWhatsAppUrl(ADMIN_WA_NUMBER, msg);
+                    };
+                } else {
+                    infoBox.innerHTML = `
+                        <div class="font-extrabold">Transfer Tanda Jadi / Kunci Unit: ${formatRupiah(LOCK_FEE_AMOUNT)}</div>
+                        <p class="text-[11px]">
+                            Scan QRIS di bawah sebesar <strong>Rp5.000</strong> setelah stok dikonfirmasi Admin. Potong harga saat deal, hangus jika batal sepihak, refund 100% jika penjual bermasalah.
+                        </p>
+                    `;
+                    confirmBtn.onclick = function() { confirmRekberToAdmin("LOCK"); };
+                }
+            } else {
+                if (item) {
+                    infoBox.innerHTML = `
+                        <div class="flex justify-between"><span>Unit Rekber Lunas:</span><strong>${item.model} (${item.id})</strong></div>
+                        <div class="flex justify-between"><span>Nominal Harga Unit:</span><strong class="text-brand-700 text-sm">${formatRupiah(item.price)}</strong></div>
+                        <p class="text-[11px] pt-1 border-t border-brand-200/80">
+                            Jika sudah bayar Tanda Jadi Rp5.000 sebelumnya, cukup transfer sisa <strong>${formatRupiah(Math.max(0, item.price - LOCK_FEE_AMOUNT))}</strong>.
+                        </p>
+                    `;
+                    confirmBtn.onclick = function() {
+                        const msg = `Halo Admin Subang Gadget (0821-1940-0100),\n` +
+                                    `Saya ingin konfirmasi pembayaran *Rekber Lunas QRIS*:\n\n` +
+                                    `• *Merchant:* Jasa Suruh Indonesia (NMID: ID1026589658958 / A01)\n` +
+                                    `• *Kode Unit:* ${item.id}\n` +
+                                    `• *Tipe HP:* ${item.model}\n` +
+                                    `• *Harga Unit:* ${formatRupiah(item.price)}\n\n` +
+                                    `Berikut saya lampirkan bukti transfer QRIS.`;
+                        openWhatsAppUrl(ADMIN_WA_NUMBER, msg);
+                    };
+                } else {
+                    infoBox.innerHTML = `
+                        <div class="font-extrabold">Pembayaran Rekber Lunas QRIS</div>
+                        <p class="text-[11px]">
+                            Scan QRIS <strong>Jasa Suruh Indonesia</strong> sesuai nominal kesepakatan dengan Admin, lalu kirim bukti transfer ke WhatsApp Admin.
+                        </p>
+                    `;
+                    confirmBtn.onclick = function() { confirmRekberToAdmin("FULL"); };
+                }
+            }
+        }
+
+        function closeRekberModal() {
+            const modal = document.getElementById("rekberModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            document.body.style.overflow = "";
+        }
+
+        function confirmRekberToAdmin(mode = "LOCK") {
+            const label = mode === "LOCK" ? "Tanda Jadi / Kunci Unit (Rp5.000)" : "Rekber Lunas QRIS";
+            const msg = `Halo Admin Subang Gadget (0821-1940-0100),\n` +
+                        `Saya ingin konfirmasi pembayaran *${label}*:\n\n` +
+                        `• *Merchant:* Jasa Suruh Indonesia\n` +
+                        `• *NMID:* ID1026589658958 (Kode A01)\n\n` +
+                        `Saya akan mengirimkan screenshot bukti pembayaran pada chat ini.`;
+            openWhatsAppUrl(ADMIN_WA_NUMBER, msg);
+        }
+
+        // ==========================================
+        // 12. MODE ADMIN, PELACAKAN & TEMPLATE WA
+        // ==========================================
+        function handleAdminNavClick() {
+            if (isAdminAuthenticated) {
+                const sec = document.getElementById("adminDashboardSection");
+                sec.scrollIntoView({ behavior: "smooth" });
+                return;
+            }
+            document.getElementById("adminPinInput").value = "";
+            document.getElementById("adminPinError").classList.add("hidden");
+            const modal = document.getElementById("adminLoginModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            setTimeout(() => document.getElementById("adminPinInput").focus(), 50);
+        }
+
+        function closeAdminLoginModal() {
+            const modal = document.getElementById("adminLoginModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function handleAdminLogin(event) {
+            event.preventDefault();
+            const entered = document.getElementById("adminPinInput").value;
+            if (entered === ADMIN_PIN) {
+                isAdminAuthenticated = true;
+                closeAdminLoginModal();
+                document.getElementById("adminBtnLabel").textContent = "Admin Aktif";
+                document.getElementById("adminBtnLabelMobile").textContent = "Aktif";
+                document.getElementById("adminToggleBtn").classList.replace("bg-slate-100", "bg-amber-400");
+                const sec = document.getElementById("adminDashboardSection");
+                sec.classList.remove("hidden");
+                renderAdminDashboard();
+                sec.scrollIntoView({ behavior: "smooth" });
+            } else {
+                document.getElementById("adminPinError").classList.remove("hidden");
+            }
+        }
+
+        function logoutAdmin() {
+            isAdminAuthenticated = false;
+            document.getElementById("adminDashboardSection").classList.add("hidden");
+            document.getElementById("adminBtnLabel").textContent = "Mode Admin";
+            document.getElementById("adminBtnLabelMobile").textContent = "Admin";
+            document.getElementById("adminToggleBtn").classList.replace("bg-amber-400", "bg-slate-100");
+        }
+
+        function switchAdminTab(tabName) {
+            const panels = {
+                UNITS: document.getElementById("adminPanelUnits"),
+                TEMPLATES: document.getElementById("adminPanelTemplates"),
+                TX: document.getElementById("adminPanelTx"),
+                BRAND: document.getElementById("adminPanelBrand")
+            };
+            const buttons = {
+                UNITS: document.getElementById("adminTabUnitsBtn"),
+                TEMPLATES: document.getElementById("adminTabTemplatesBtn"),
+                TX: document.getElementById("adminTabTxBtn"),
+                BRAND: document.getElementById("adminTabBrandBtn")
+            };
+
+            Object.keys(panels).forEach(key => {
+                if (key === tabName) {
+                    panels[key].classList.remove("hidden");
+                    buttons[key].className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-amber-400 text-slate-950 transition-all";
+                } else {
+                    panels[key].classList.add("hidden");
+                    buttons[key].className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition-all";
+                }
+            });
+
+            if (tabName === "TEMPLATES") {
+                populateAdminTemplateSelect();
+                renderAdminTemplates();
+            }
+            if (tabName === "BRAND") {
+                renderBrandLogos();
+            }
+        }
+
+        function populateAdminTemplateSelect() {
+            const select = document.getElementById("adminTemplateUnitSelect");
+            const currentVal = select.value;
+            select.innerHTML = productsData.map(u =>
+                `<option value="${u.id}">${u.id} — ${u.model} (${formatRupiah(u.price)})</option>`
+            ).join("");
+            if (currentVal && productsData.some(u => u.id === currentVal)) {
+                select.value = currentVal;
+            }
+        }
+
+        function renderAdminTemplates() {
+            const select = document.getElementById("adminTemplateUnitSelect");
+            const unit = productsData.find(u => u.id === select.value) || productsData[0];
+            if (!unit) return;
+
+            const fee = calculateAdminCommission(unit.price);
+            const sisa = Math.max(0, unit.price - LOCK_FEE_AMOUNT);
+
+            const tpl1 = `Halo Kak! Terima kasih sudah menghubungi *Admin Subang Gadget*.\n` +
+                         `Unit *${unit.id} (${unit.model})* harga *${formatRupiah(unit.price)}* lokasi Kec. ${unit.location} sedang kami cek ketersediaannya ke pemilik unit secara GRATIS.\n\n` +
+                         `Mohon tunggu sebentar ya Kak, jika unit ready akan langsung kami kabari untuk tahap Kunci Unit (Rp5.000).`;
+
+            const tpl2 = `Kabar baik Kak! Unit *${unit.id} (${unit.model})* konfirmasi *READY*.\n\n` +
+                         `Untuk mengunci unit (Hold 3–6 jam agar tidak diambil pembeli lain) serta meminta video cek fisik terbaru dari penjual, silakan transfer *Tanda Jadi Rp5.000* ke QRIS Resmi kami:\n` +
+                         `• *Merchant:* Jasa Suruh Indonesia\n` +
+                         `• *NMID:* ID1026589658958 (Kode A01)\n` +
+                         `• *Nominal Tanda Jadi:* Rp5.000\n\n` +
+                         `*Aturan Jaminan:*\n` +
+                         `✅ Jika DEAL: Rp5.000 memotong harga HP (sisa bayar *${formatRupiah(sisa)}*).\n` +
+                         `❌ Jika pembeli batal sepihak: Rp5.000 hangus.\n` +
+                         `🔄 Jika unit tidak sesuai / penjual batal: Rp5.000 *REFUND 100%*.\n\n` +
+                         `Silakan kirim bukti transfer QRIS-nya di sini ya Kak.`;
+
+            const tpl3 = `Halo Kak *${unit.ownerName}*, info dari *Admin Subang Gadget*.\n\n` +
+                         `Calon pembeli untuk unit *${unit.id} (${unit.model})* sudah serius dan mentransfer *Tanda Jadi Kunci Unit Rp5.000* ke Admin.\n` +
+                         `Mohon unit di-hold sementara (3–6 jam) dan kirimkan *video singkat kondisi fisik & fungsi terbaru* (layar, kamera, sinyal, baterai) ke chat ini untuk diteruskan ke pembeli sebelum COD / pelunasan Rekber.\n` +
+                         `_(Catatan komisi admin jika transaksi sukses: ${formatRupiah(fee)})_`;
+
+            const templates = [
+                {
+                    id: "tplStage1",
+                    badge: "TAHAP 1 • KE PEMBELI",
+                    title: "Balasan Cek Stok Gratis",
+                    text: tpl1,
+                    waAction: null
+                },
+                {
+                    id: "tplStage2",
+                    badge: "TAHAP 2 • KE PEMBELI",
+                    title: "Minta Tanda Jadi QRIS Rp5.000",
+                    text: tpl2,
+                    waAction: null
+                },
+                {
+                    id: "tplStage3",
+                    badge: "TAHAP 2B • KE PENJUAL",
+                    title: "Info Unit Dikunci & Minta Video Cek",
+                    text: tpl3,
+                    waAction: () => openWhatsAppUrl(sanitizeWaPhone(unit.ownerPhone), tpl3)
+                }
+            ];
+
+            document.getElementById("adminTemplatesGrid").innerHTML = templates.map(t => `
+                <div class="bg-slate-900 border border-slate-700 rounded-2xl p-4 flex flex-col justify-between space-y-3">
+                    <div class="space-y-2">
+                        <span class="inline-block text-[10px] font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2.5 py-0.5 rounded-full">
+                            ${t.badge}
+                        </span>
+                        <h4 class="text-sm font-extrabold text-white">${t.title}</h4>
+                        <textarea id="${t.id}" rows="9" readonly
+                            class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 text-xs text-slate-300 leading-relaxed outline-none">${t.text}</textarea>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="copyTemplateText('${t.id}', this)"
+                            class="flex-1 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold py-2 px-3 rounded-xl text-xs transition-all">
+                            Salin Teks WA
+                        </button>
+                        ${t.waAction ? `
+                            <button type="button" onclick="sendTemplateToOwner('${unit.id}')"
+                                class="bg-wa-600 hover:bg-wa-500 text-white font-bold py-2 px-3 rounded-xl text-xs">
+                                Kirim ke Pemilik
+                            </button>
+                        ` : ""}
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function copyTemplateText(textareaId, btnEl) {
+            const ta = document.getElementById(textareaId);
+            if (!ta) return;
+            ta.select();
+            ta.setSelectionRange(0, 99999);
+            try {
+                document.execCommand("copy");
+                const original = btnEl.textContent;
+                btnEl.textContent = "✓ Tersalin!";
+                setTimeout(() => { btnEl.textContent = original; }, 1600);
+            } catch (e) {}
+        }
+
+        function sendTemplateToOwner(unitId) {
+            const unit = productsData.find(u => u.id === unitId);
+            const ta = document.getElementById("tplStage3");
+            if (!unit || !ta) return;
+            openWhatsAppUrl(sanitizeWaPhone(unit.ownerPhone), ta.value);
+        }
+
+        function renderAdminDashboard() {
+            const totalUnits = productsData.length;
+            const availableUnits = productsData.filter(u => u.status === "Tersedia").length;
+            const heldUnits = productsData.filter(u => u.status === "Dikunci / Hold").length;
+            const estTotalCommission = productsData.reduce((acc, u) => acc + calculateAdminCommission(u.price), 0);
+
+            document.getElementById("adminStatsGrid").innerHTML = `
+                <div class="bg-slate-800 border border-slate-700 rounded-2xl p-4">
+                    <div class="text-xs text-slate-400">Unit Tersedia / Dikunci</div>
+                    <div class="text-2xl font-extrabold text-emerald-400 mt-1">${availableUnits} <span class="text-sm text-amber-400">(${heldUnits} Hold)</span></div>
+                </div>
+                <div class="bg-slate-800 border border-slate-700 rounded-2xl p-4">
+                    <div class="text-xs text-slate-400">Bukti Transaksi Sukses</div>
+                    <div class="text-2xl font-extrabold text-amber-400 mt-1">${transactionsData.length} Transaksi</div>
+                </div>
+                <div class="bg-slate-800 border border-slate-700 rounded-2xl p-4">
+                    <div class="text-xs text-slate-400">Potensi Komisi Flat (Maks 50rb)</div>
+                    <div class="text-xl sm:text-2xl font-extrabold text-sky-400 mt-1">${formatRupiah(estTotalCommission)}</div>
+                </div>
+                <div class="bg-slate-800 border border-slate-700 rounded-2xl p-4">
+                    <div class="text-xs text-slate-400">Rekber QRIS & Tanda Jadi</div>
+                    <div class="text-sm font-extrabold text-white mt-1.5">Jasa Suruh Indonesia</div>
+                    <div class="text-[11px] font-mono text-slate-400">Kunci Unit: Rp5.000</div>
+                </div>
+            `;
+
+            const query = (document.getElementById("adminSearchInput").value || "").trim().toLowerCase();
+            const filtered = productsData.filter(item =>
+                !query ||
+                item.id.toLowerCase().includes(query) ||
+                item.model.toLowerCase().includes(query) ||
+                item.ownerName.toLowerCase().includes(query) ||
+                item.ownerPhone.includes(query) ||
+                item.location.toLowerCase().includes(query)
+            );
+
+            const tbody = document.getElementById("adminTableBody");
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-slate-400">Tidak ada data unit/pemilik yang cocok dengan pencarian "${query}".</td></tr>`;
+            } else {
+                tbody.innerHTML = filtered.map(item => {
+                    const commission = calculateAdminCommission(item.price);
+                    const isSold = item.status === "Terjual";
+                    const isHeld = item.status === "Dikunci / Hold";
+                    const rep = getSellerReputation(item.ownerName);
+
+                    const statusBadgeClass = isSold
+                        ? "bg-rose-500/20 text-rose-300 border border-rose-500/40"
+                        : isHeld
+                            ? "bg-amber-500/20 text-amber-300 border border-amber-500/40"
+                            : "bg-emerald-500/20 text-emerald-300 border border-emerald-500/40";
+
+                    return `
+                        <tr class="hover:bg-slate-800/70 transition-colors">
+                            <td class="py-3.5 px-3 align-top">
+                                <span class="inline-block font-mono font-extrabold text-xs bg-amber-400 text-slate-950 px-2 py-0.5 rounded mb-1">${item.id}</span>
+                                <div class="font-bold text-white">${item.model}</div>
+                                <div class="text-[11px] text-slate-400">${item.brand} • ${item.condition}</div>
+                            </td>
+                            <td class="py-3.5 px-3 align-top">
+                                <div class="font-bold text-emerald-300">${formatRupiah(item.price)}</div>
+                                <div class="text-[11px] text-sky-300 font-semibold">Komisi: ${formatRupiah(commission)}</div>
+                                <div class="text-[10px] text-slate-400">${getCommissionTierLabel(item.price)}</div>
+                            </td>
+                            <td class="py-3.5 px-3 align-top">
+                                <div class="font-extrabold text-white">${item.ownerName}</div>
+                                <div class="font-mono text-xs text-amber-300 mt-0.5">${item.ownerPhone}</div>
+                                <div class="text-[11px] text-amber-400 font-bold mt-0.5">
+                                    ${rep.txCount > 0 ? `★ ${rep.avgRating.toFixed(1)} (${rep.txCount}x sukses)` : "Penjual Baru (0x)"}
+                                </div>
+                            </td>
+                            <td class="py-3.5 px-3 align-top max-w-xs">
+                                <div class="font-bold text-slate-200">Kec. ${item.location}</div>
+                                <div class="text-[11px] text-slate-400 leading-snug mt-0.5">${item.addressDetail}</div>
+                            </td>
+                            <td class="py-3.5 px-3 align-top">
+                                <span class="inline-block text-[11px] font-extrabold px-2.5 py-1 rounded-full ${statusBadgeClass}">
+                                    ${item.status}
+                                </span>
+                            </td>
+                            <td class="py-3.5 px-3 align-top text-right space-y-1.5">
+                                <button type="button" onclick="contactOwnerFromAdmin('${item.id}')"
+                                    class="w-full sm:w-auto inline-flex items-center justify-center bg-wa-600 hover:bg-wa-500 text-white font-bold text-xs px-3 py-1.5 rounded-lg shadow">
+                                    Hubungi Pemilik WA
+                                </button>
+                                <div class="flex flex-wrap items-center justify-end gap-1">
+                                    <button type="button" onclick="setUnitStatus('${item.id}', 'Tersedia')"
+                                        class="bg-slate-700 hover:bg-slate-600 text-emerald-300 font-semibold text-[11px] px-2 py-1 rounded-lg">
+                                        Tersedia
+                                    </button>
+                                    <button type="button" onclick="setUnitStatus('${item.id}', 'Dikunci / Hold')"
+                                        class="bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 font-semibold text-[11px] px-2 py-1 rounded-lg">
+                                        Hold Rp5rb
+                                    </button>
+                                    <button type="button" onclick="openUploadTxModal('${item.id}')"
+                                        class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px] px-2 py-1 rounded-lg">
+                                        + Terjual & Rating
+                                    </button>
+                                    <button type="button" onclick="deleteUnit('${item.id}')"
+                                        class="bg-rose-900/70 hover:bg-rose-700 text-rose-200 font-semibold text-[11px] px-2 py-1 rounded-lg">
+                                        Hapus
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    `;
+                }).join("");
+            }
+
+            // Render Tabel Bukti Transaksi di Dashboard Admin
+            const txBody = document.getElementById("adminTxTableBody");
+            txBody.innerHTML = transactionsData.map(tx => `
+                <tr class="hover:bg-slate-800/70 transition-colors">
+                    <td class="py-3 px-3 align-top">
+                        <div class="font-bold text-white">${tx.hpModel}</div>
+                        <div class="text-[11px] text-slate-400">${tx.date || "-"} • Kec. ${tx.location}</div>
+                    </td>
+                    <td class="py-3 px-3 align-top">
+                        <div class="font-bold text-emerald-300">${tx.sellerName}</div>
+                        <div class="text-xs text-amber-400 font-extrabold">★ ${Number(tx.rating).toFixed(1)}</div>
+                    </td>
+                    <td class="py-3 px-3 align-top">
+                        <div class="font-bold text-white">${formatRupiah(tx.amount)}</div>
+                        <div class="text-[11px] text-sky-300">${tx.method}</div>
+                    </td>
+                    <td class="py-3 px-3 align-top max-w-xs">
+                        <div class="text-xs text-slate-300 italic">"${tx.review}"</div>
+                        <div class="text-[10px] text-slate-400 mt-0.5">Oleh: ${tx.buyerName}</div>
+                    </td>
+                    <td class="py-3 px-3 align-top text-right">
+                        <button type="button" onclick="deleteTransaction('${tx.id}')"
+                            class="bg-rose-900/70 hover:bg-rose-700 text-rose-200 font-semibold text-[11px] px-2.5 py-1 rounded-lg">
+                            Hapus Bukti
+                        </button>
+                    </td>
+                </tr>
+            `).join("");
+
+            populateAdminTemplateSelect();
+            renderAdminTemplates();
+        }
+
+        function contactOwnerFromAdmin(unitId) {
+            const item = productsData.find(p => p.id === unitId);
+            if (!item) return;
+
+            const ownerWa = sanitizeWaPhone(item.ownerPhone);
+            const fee = calculateAdminCommission(item.price);
+            const msg = `Halo Kak *${item.ownerName}*,\n` +
+                        `Saya *Admin Subang Gadget (0821-1940-0100)*.\n\n` +
+                        `Ada calon pembeli yang menanyakan unit Anda:\n` +
+                        `• *Kode Unit:* ${item.id}\n` +
+                        `• *Tipe HP:* ${item.model}\n` +
+                        `• *Harga:* ${formatRupiah(item.price)} (Komisi Admin: ${formatRupiah(fee)})\n` +
+                        `• *Lokasi COD:* Kec. ${item.location} (${item.addressDetail})\n\n` +
+                        `Apakah unit masih ready agar pembeli bisa langsung bayar Tanda Jadi Rp5.000 untuk mengunci jadwal transaksi?`;
+            openWhatsAppUrl(ownerWa, msg);
+        }
+
+        function setUnitStatus(unitId, newStatus) {
+            const idx = productsData.findIndex(p => p.id === unitId);
+            if (idx === -1) return;
+            productsData[idx].status = newStatus;
+            saveProducts(productsData);
+            renderCatalog();
+            if (isAdminAuthenticated) renderAdminDashboard();
+        }
+
+        function deleteUnit(unitId) {
+            productsData = productsData.filter(p => p.id !== unitId);
+            saveProducts(productsData);
+            renderCatalog();
+            if (isAdminAuthenticated) renderAdminDashboard();
+        }
+
+        function deleteTransaction(txId) {
+            transactionsData = transactionsData.filter(t => t.id !== txId);
+            saveTransactions(transactionsData);
+            renderTransactionGallery();
+            renderCatalog();
+            if (isAdminAuthenticated) renderAdminDashboard();
+        }
+
+        // ==========================================
+        // 13. INISIALISASI SAAT HALAMAN SIAP
+        // ==========================================
+        document.addEventListener("DOMContentLoaded", function() {
+            renderBrandLogos();
+            renderQrisVisuals();
+            renderTransactionGallery();
+            renderCatalog();
+
+            document.getElementById("searchInput").addEventListener("input", renderCatalog);
+            document.getElementById("conditionFilter").addEventListener("change", renderCatalog);
+            document.getElementById("locationFilter").addEventListener("change", renderCatalog);
+            document.getElementById("sortFilter").addEventListener("change", renderCatalog);
+
+            document.querySelectorAll(".brand-pill").forEach(btn => {
+                btn.addEventListener("click", function() {
+                    selectedBrand = this.dataset.brand;
+                    document.querySelectorAll(".brand-pill").forEach(b => {
+                        b.className = b === this
+                            ? "brand-pill active shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-brand-600 text-white transition-all"
+                            : "brand-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all";
+                    });
+                    renderCatalog();
+                });
+            });
+
+            document.getElementById("adminSearchInput").addEventListener("input", function() {
+                if (isAdminAuthenticated) renderAdminDashboard();
+            });
+
+            ["productModal", "sellModal", "uploadTxModal", "successPostModal", "adminLoginModal", "rekberModal"].forEach(modalId => {
+                const el = document.getElementById(modalId);
+                if (el) {
+                    el.addEventListener("click", function(e) {
+                        if (e.target.id === modalId) {
+                            el.classList.add("hidden");
+                            el.classList.remove("flex");
+                            document.body.style.overflow = "";
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
